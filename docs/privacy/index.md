@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 27 October 2026_
+_Last updated: 23 November 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan and group khatm. It is
@@ -79,6 +79,18 @@ recitations. Privacy policies: Tarteel <https://tarteel.ai/privacy>, QuranicAudi
 <https://quranicaudio.com/privacy.html>, mp3quran.net <https://www.mp3quran.net/eng/privacy>;
 EveryAyah does not publish one.
 
+### Recitation check (microphone, on your phone)
+
+In the reader (Hafs or Warsh) you can recite selected ayahs and have the app point out tajweed mistakes. Only
+then, after you allow it, the app uses the **microphone**: the recording is kept in the phone's
+memory while the check runs, is analysed **on your phone** by an AI model, and is then discarded.
+It is never saved, never sent to us or to anyone, and never leaves your phone. The model (about
+26 MB) is downloaded once from **GitHub** (`github.com`, the app's own release); like any website,
+GitHub receives your IP address and the name of the file. GitHub's privacy statement:
+<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>. You can
+refuse or withdraw the microphone permission at any time in the phone's settings; only the check
+needs it.
+
 ## 2. Who can see your data
 
 - **You.** Your data is protected by your account: no other user can read it.
@@ -104,7 +116,8 @@ We do **not** sell your data, share it for advertising, or use it to build adver
 - No ads and no advertising identifiers.
 - No analytics, tracking or crash-reporting SDKs. (Google Play may give us anonymous crash
   statistics, "Android vitals", as it does for every app.)
-- No access to your contacts, photos, microphone or precise location.
+- No access to your contacts, photos or precise location, and no recording: the microphone is used
+  only during a recitation check you start, on your phone (see above).
 - No public profiles and no messaging between users (only the teacher's short weekly note).
 
 ## 4. Security
