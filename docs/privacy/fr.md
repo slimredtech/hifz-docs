@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 27 octobre 2026_
+_Dernière mise à jour : 23 novembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan et
@@ -84,6 +84,19 @@ Politiques de confidentialité : Tarteel <https://tarteel.ai/privacy>, QuranicAu
 <https://quranicaudio.com/privacy.html>, mp3quran.net <https://www.mp3quran.net/eng/privacy> ;
 EveryAyah n'en publie pas.
 
+### Vérification de la récitation (micro, sur votre téléphone)
+
+Dans le lecteur (Hafs ou Warsh), vous pouvez réciter des versets sélectionnés et laisser l'application
+relever les fautes de tajwid. Seulement alors, et après votre accord, l'application utilise le
+**micro** : l'enregistrement reste dans la mémoire du téléphone le temps de la vérification, est
+analysé **sur votre téléphone** par un modèle d'IA, puis effacé. Il n'est jamais conservé, jamais
+envoyé, ni à nous ni à personne, et ne quitte jamais votre téléphone. Le modèle (environ 26 Mo) est
+téléchargé une fois depuis **GitHub** (`github.com`, la publication de l'application) ; comme tout
+site web, GitHub reçoit votre adresse IP et le nom du fichier. Déclaration de confidentialité de
+GitHub : <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages du
+téléphone ; seule la vérification en a besoin.
+
 ## 2. Qui peut voir vos données
 
 - **Vous.** Vos données sont protégées par votre compte : aucun autre utilisateur ne peut les lire.
@@ -111,7 +124,9 @@ pas de profils publicitaires.
 - Pas de publicité ni d'identifiant publicitaire.
 - Pas de SDK d'analyse, de suivi ou de rapports de plantage. (Google Play peut nous fournir des
   statistiques anonymes de plantage, « Android vitals », comme pour toute application.)
-- Pas d'accès à vos contacts, photos, micro ni à votre position précise.
+- Pas d'accès à vos contacts, photos ni à votre position précise, et aucun enregistrement : le micro
+  ne sert que pendant une vérification de la récitation que vous lancez, sur votre téléphone (voir
+  plus haut).
 - Pas de profils publics ni de messagerie entre utilisateurs (seulement la courte note
   hebdomadaire de l'enseignant).
 
