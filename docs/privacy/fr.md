@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 23 novembre 2026_
+_Dernière mise à jour : 1er décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan et
@@ -17,8 +17,9 @@ quelles données l'application utilise, pourquoi, où elles sont stockées, qui 
 comment les supprimer.
 
 **En bref :** vous n'avez pas à donner votre nom ni votre e-mail. L'application crée un compte
-anonyme pour sauvegarder votre progression. Pas de publicité, pas de vente de données, et aucun
-SDK d'analyse ou de publicité dans l'application.
+anonyme pour sauvegarder votre progression. Pas de publicité, pas de vente de données. Des
+statistiques anonymes et des rapports de plantage (Firebase) nous aident à améliorer l'application ;
+vous pouvez les désactiver dans les Réglages.
 
 ## 1. Données utilisées
 
@@ -97,6 +98,33 @@ GitHub : <https://docs.github.com/site-policy/privacy-policies/github-general-pr
 Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages du
 téléphone ; seule la vérification en a besoin.
 
+### Statistiques d'utilisation et rapports de plantage (Firebase, Android)
+
+Pour corriger les plantages et voir quelles fonctions sont utilisées, l'application envoie des
+statistiques anonymes à **Google Firebase Analytics** et les rapports de plantage à **Firebase
+Crashlytics**. Vous pouvez désactiver les deux à tout moment dans Réglages > « Partager des
+statistiques anonymes et les rapports de plantage » ; plus rien n'est envoyé ensuite.
+
+- **Statistiques d'utilisation :** les écrans ouverts (par leur nom, comme « lecteur » ou
+  « adhkar », jamais une page, un groupe ou un code), et des actions comme la fin de l'accueil,
+  une page lue ou mémorisée, la note d'une révision, une récitation écoutée ou vérifiée, un verset
+  ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, un khatm en groupe créé ou
+  rejoint, un téléchargement lancé, l'écran Premium consulté ou un achat. Chacune n'est
+  accompagnée que de courtes étiquettes (riwaya, récitateur, formule, nombre de versets) et de
+  votre configuration (langue, riwaya, thème, taille du texte, tajweed, mémorisation ou Premium
+  activés). Firebase ajoute un identifiant aléatoire d'installation, la version de l'application,
+  le modèle du téléphone, la version d'Android et un pays approximatif déduit de l'adresse IP.
+- **Rapports de plantage :** quand l'application plante ou qu'un écran échoue, l'erreur, sa trace,
+  les derniers écrans ouverts, votre configuration (comme ci-dessus), le modèle du téléphone, la
+  version d'Android et la mémoire libre.
+- **Jamais envoyés :** le Coran ou les adhkar que vous lisez ou récitez, vos notes, noms, e-mail,
+  identifiant de compte, codes de groupe, lieu, ni aucun identifiant publicitaire (l'identifiant
+  publicitaire Android, l'Android ID et la personnalisation publicitaire sont désactivés).
+
+Google traite ces données pour nous en tant que prestataire. Firebase conserve les statistiques
+14 mois et les rapports de plantage 90 jours. Politique de confidentialité de Google :
+<https://policies.google.com/privacy> ; Firebase : <https://firebase.google.com/support/privacy>.
+
 ## 2. Qui peut voir vos données
 
 - **Vous.** Vos données sont protégées par votre compte : aucun autre utilisateur ne peut les lire.
@@ -112,8 +140,8 @@ téléphone ; seule la vérification en a besoin.
   groupe vous en retire.
 - **Les prestataires** qui traitent les données pour nous : Supabase (base de données et
   connexion, serveurs en Irlande, Union européenne), RevenueCat (statut des achats) et Google
-  (connexion, paiements, et Firebase Cloud Messaging, qui transmet les notifications du khatm en
-  groupe). Ils ne peuvent les utiliser que pour nous fournir leur service.
+  (connexion, paiements, Firebase Cloud Messaging, qui transmet les notifications du khatm en
+  groupe, et Firebase Analytics et Crashlytics, voir plus haut). Ils ne peuvent les utiliser que pour nous fournir leur service.
 - Les autorités, uniquement si la loi l'exige.
 
 Nous ne **vendons pas** vos données, ne les partageons pas à des fins publicitaires et ne créons
@@ -122,8 +150,9 @@ pas de profils publicitaires.
 ## 3. Ce que nous ne faisons pas
 
 - Pas de publicité ni d'identifiant publicitaire.
-- Pas de SDK d'analyse, de suivi ou de rapports de plantage. (Google Play peut nous fournir des
-  statistiques anonymes de plantage, « Android vitals », comme pour toute application.)
+- Pas de suivi à travers d'autres applications ou sites, ni de profil publicitaire. Les
+  statistiques d'utilisation et les rapports de plantage sont anonymes et peuvent être désactivés
+  (voir plus haut).
 - Pas d'accès à vos contacts, photos ni à votre position précise, et aucun enregistrement : le micro
   ne sert que pendant une vérification de la récitation que vous lancez, sur votre téléphone (voir
   plus haut).
