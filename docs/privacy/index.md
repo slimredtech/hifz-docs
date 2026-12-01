@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 23 November 2026_
+_Last updated: 1 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan and group khatm. It is
@@ -16,8 +16,8 @@ developed by beyapps ("we"). This policy explains what data the app uses, why, w
 stored, who can see it, and how to delete it.
 
 **In short:** you do not need to give your name or email. The app creates an anonymous account so
-your progress is backed up. We do not show ads, we do not sell data, and there is no analytics or
-advertising SDK in the app.
+your progress is backed up. We do not show ads and we do not sell data. Anonymous usage statistics
+and crash reports (Firebase) help us improve the app; you can turn them off in Settings.
 
 ## 1. Data the app uses
 
@@ -91,6 +91,30 @@ GitHub receives your IP address and the name of the file. GitHub's privacy state
 refuse or withdraw the microphone permission at any time in the phone's settings; only the check
 needs it.
 
+### Usage statistics and crash reports (Firebase, Android)
+
+To fix crashes and see which features are used, the app sends anonymous statistics to **Google
+Firebase Analytics** and crash reports to **Firebase Crashlytics**. You can turn both off at any
+time in Settings > "Share anonymous usage and crash reports"; nothing more is sent after that.
+
+- **Usage statistics:** the screens opened (by name, such as "reader" or "adhkar", never a page,
+  group or code), and actions such as finishing onboarding, a page read or memorized, a review
+  rating, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
+  round finished, a group khatm created or joined, a download started, the Premium screen viewed
+  or a purchase. Each comes with short labels only (riwaya, reciter, plan, number of ayahs), and
+  with your setup (language, riwaya, theme, text size, whether tajweed, memorization or Premium is
+  on). Firebase adds a random app-instance ID, the app version, the phone model, Android version
+  and an approximate country derived from the IP address.
+- **Crash reports:** when the app crashes or a screen fails, the error, its stack trace, the last
+  screens opened, your setup (as above), the phone model, Android version and free memory.
+- **Never sent:** the Quran or adhkar you read or say, your notes, names, email, account
+  identifier, group codes, location, or any advertising identifier (the Android advertising ID,
+  Android ID and ad personalisation are turned off).
+
+Google processes this data for us as a service provider. Firebase keeps analytics data for 14
+months and crash reports for 90 days. Google's privacy policy: <https://policies.google.com/privacy>;
+Firebase: <https://firebase.google.com/support/privacy>.
+
 ## 2. Who can see your data
 
 - **You.** Your data is protected by your account: no other user can read it.
@@ -104,8 +128,9 @@ needs it.
   and read each juz, and the members' display names. Never anything else. Leaving the group
   removes you from it.
 - **Service providers** that process data for us: Supabase (database and sign-in, servers in Ireland,
-  European Union), RevenueCat (purchase status) and Google (sign-in, payments, and Firebase Cloud
-  Messaging, which delivers group khatm notifications). They may use it only to provide their
+  European Union), RevenueCat (purchase status) and Google (sign-in, payments, Firebase Cloud
+  Messaging, which delivers group khatm notifications, and Firebase Analytics and Crashlytics,
+  see above). They may use it only to provide their
   service to us.
 - Authorities, only if the law requires it.
 
@@ -114,8 +139,8 @@ We do **not** sell your data, share it for advertising, or use it to build adver
 ## 3. What we do not do
 
 - No ads and no advertising identifiers.
-- No analytics, tracking or crash-reporting SDKs. (Google Play may give us anonymous crash
-  statistics, "Android vitals", as it does for every app.)
+- No tracking across other apps or websites, and no advertising profiles. Usage statistics and
+  crash reports are anonymous and can be turned off (see above).
 - No access to your contacts, photos or precise location, and no recording: the microphone is used
   only during a recitation check you start, on your phone (see above).
 - No public profiles and no messaging between users (only the teacher's short weekly note).
