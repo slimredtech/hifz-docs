@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 1er décembre 2026_
+_Dernière mise à jour : 5 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan et
@@ -96,7 +96,15 @@ téléchargé une fois depuis **GitHub** (`github.com`, la publication de l'appl
 site web, GitHub reçoit votre adresse IP et le nom du fichier. Déclaration de confidentialité de
 GitHub : <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 Vous pouvez refuser ou retirer l'autorisation du micro à tout moment dans les réglages du
-téléphone ; seule la vérification en a besoin.
+téléphone ; seuls la vérification et le Tasmee'a en ont besoin.
+
+Le **Tasmee'a** (sur l'écran Hifz, Android) fonctionne de la même façon : pendant que vous récitez
+de mémoire, le son du micro est analysé **sur votre téléphone** par le même modèle, quelques
+secondes à la fois, pour suivre où vous en êtes et relever les mots oubliés ou dits autrement. Le
+son est effacé au fur et à mesure : il n'est jamais conservé, jamais envoyé, et ne quitte jamais
+votre téléphone. L'écran reste allumé pendant l'écoute. Si vous partagez un rapport de test, il
+contient des durées et les lettres phonétiques du modèle, jamais de son, et ne va que là où vous
+l'envoyez.
 
 ### Statistiques d'utilisation et rapports de plantage (Firebase, Android)
 
@@ -154,8 +162,8 @@ pas de profils publicitaires.
   statistiques d'utilisation et les rapports de plantage sont anonymes et peuvent être désactivés
   (voir plus haut).
 - Pas d'accès à vos contacts, photos ni à votre position précise, et aucun enregistrement : le micro
-  ne sert que pendant une vérification de la récitation que vous lancez, sur votre téléphone (voir
-  plus haut).
+  ne sert que pendant une vérification de la récitation ou un Tasmee'a que vous lancez, sur votre
+  téléphone (voir plus haut).
 - Pas de profils publics ni de messagerie entre utilisateurs (seulement la courte note
   hebdomadaire de l'enseignant).
 
