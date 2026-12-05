@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 1 December 2026_
+_Last updated: 5 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan and group khatm. It is
@@ -89,7 +89,14 @@ It is never saved, never sent to us or to anyone, and never leaves your phone. T
 GitHub receives your IP address and the name of the file. GitHub's privacy statement:
 <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>. You can
 refuse or withdraw the microphone permission at any time in the phone's settings; only the check
-needs it.
+and Tasmee'a need it.
+
+**Tasmee'a** (on the Hifz screen, Android) works the same way: while you recite from memory, the
+microphone's audio is analysed **on your phone** by the same model, a few seconds at a time, to
+follow where you are and point out words missed or said differently. The audio is discarded as it
+goes: it is never saved, never sent, and never leaves your phone. The screen stays on while it
+listens. If you share a test report, it holds timings and the model's phonetic letters, never
+audio, and goes only where you send it.
 
 ### Usage statistics and crash reports (Firebase, Android)
 
@@ -142,7 +149,7 @@ We do **not** sell your data, share it for advertising, or use it to build adver
 - No tracking across other apps or websites, and no advertising profiles. Usage statistics and
   crash reports are anonymous and can be turned off (see above).
 - No access to your contacts, photos or precise location, and no recording: the microphone is used
-  only during a recitation check you start, on your phone (see above).
+  only during a recitation check or a Tasmee'a session you start, on your phone (see above).
 - No public profiles and no messaging between users (only the teacher's short weekly note).
 
 ## 4. Security
