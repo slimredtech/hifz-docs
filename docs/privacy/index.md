@@ -11,7 +11,8 @@ lang: en
 _Last updated: 8 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
-memorization and revision, prayer times, adhkar, the mushaf, Ramadan and group khatm. It is
+memorization and revision, prayer times, adhkar, the mushaf, Ramadan, group khatm, and points
+with optional leaderboards among people you choose. It is
 developed by beyapps ("we"). This policy explains what data the app uses, why, where it is
 stored, who can see it, and how to delete it.
 
@@ -23,19 +24,21 @@ and crash reports (Firebase) help us improve the app; you can turn them off in S
 
 ### Stored on our server (Supabase)
 
-| Data                                 | What it is                                                                                                                                                                                                                    | Why                                                                                     |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Account identifier                   | A random ID created on first launch (anonymous account). It contains no personal information.                                                                                                                                 | To back up and sync your progress                                                       |
-| Google account (only if you link it) | Your email address and the basic profile Google provides (name, profile picture link), and the Google account ID                                                                                                              | To sign you in on another phone; the app shows only the email                           |
-| Memorization progress                | For each page: whether it is memorized, when, its review schedule and your last rating                                                                                                                                        | To plan your daily reviews                                                              |
-| Review history                       | The page, date, type and rating (Good / Hard / Forgot) of each review                                                                                                                                                         | Scheduling, streak and statistics                                                       |
-| Settings                             | Daily targets, memorization direction, streak, the prayer or time chosen for your reminder, and which adhkar reminders are on                                                                                                 | So your settings follow you to a new phone                                              |
-| Activity days                        | The days you used the app, the number of reviews, whether the day's plan was completed, and which parts of the app you used that day (hifz, Quran, prayer times, adhkar, Ramadan, group khatm), never what you read or prayed | Streak across phones; to measure, in aggregate, whether the app helps people keep going |
-| Display name (optional)              | A name you may choose for teachers and partners (40 characters at most)                                                                                                                                                       | Shown only to people you link with                                                      |
-| Teacher and partner links (optional) | Who you are linked with, invite codes, weekly assignments (pages and a note of up to 140 characters)                                                                                                                          | Teacher mode and accountability partner                                                 |
-| Group khatm (optional)               | The groups you create or join (a group name of up to 40 characters, its code), and which juz you took and read                                                                                                                | To read the Quran together                                                              |
-| Notification token (group khatm)     | If you are in a group khatm and allow notifications: this phone's Firebase notification token and the app's language                                                                                                          | To tell you when a member reads a juz or joins, and when the khatm is complete          |
-| Premium status                       | Whether Premium is active, the product and its expiry date                                                                                                                                                                    | To unlock Premium features                                                              |
+| Data                                 | What it is                                                                                                                                                                                                                                    | Why                                                                                     |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Account identifier                   | A random ID created on first launch (anonymous account). It contains no personal information.                                                                                                                                                 | To back up and sync your progress                                                       |
+| Google account (only if you link it) | Your email address and the basic profile Google provides (name, profile picture link), and the Google account ID                                                                                                                              | To sign you in on another phone; the app shows only the email                           |
+| Memorization progress                | For each page: whether it is memorized, when, its review schedule and your last rating                                                                                                                                                        | To plan your daily reviews                                                              |
+| Review history                       | The page, date, type and rating (Good / Hard / Forgot) of each review                                                                                                                                                                         | Scheduling, streak and statistics                                                       |
+| Settings                             | Daily targets, memorization direction, streak, the prayer or time chosen for your reminder, and which adhkar reminders are on                                                                                                                 | So your settings follow you to a new phone                                              |
+| Activity days                        | The days you used the app, the number of reviews, whether the day's plan was completed, and which parts of the app you used that day (hifz, Quran, prayer times, adhkar, Ramadan, group khatm), never what you read or prayed                 | Streak across phones; to measure, in aggregate, whether the app helps people keep going |
+| Display name (optional)              | A name you may choose for teachers, partners, group khatms and leaderboard circles (40 characters at most)                                                                                                                                    | Shown only to people you link with or share a group or circle with                      |
+| Teacher and partner links (optional) | Who you are linked with, invite codes, weekly assignments (pages and a note of up to 140 characters)                                                                                                                                          | Teacher mode and accountability partner                                                 |
+| Group khatm (optional)               | The groups you create or join (a group name of up to 40 characters, its code), and which juz you took and read                                                                                                                                | To read the Quran together                                                              |
+| Points                               | For each day: how many times you did each kind of counted action (for example pages reviewed, adhkar sets finished, tasbih rounds), and a random ID for each of your phones so that two phones never count twice. Never what you read or said | To keep your points, level and badges on all your phones                                |
+| Leaderboards and circles (optional)  | Whether you share your points, the circles you create or join (a name of up to 40 characters and its code), and whether the weekly summary is on                                                                                              | To rank your week among people you chose                                                |
+| Notification token (optional)        | If you are in a group khatm or share your points, and allow notifications: this phone's Firebase notification token, the app's language and the phone's difference from UTC (for example +1 hour), never its location                         | Group khatm news, and the weekly summary on Saturday morning at your local time         |
+| Premium status                       | Whether Premium is active, the product and its expiry date                                                                                                                                                                                    | To unlock Premium features                                                              |
 
 **Stays on your phone only:** the city or coordinates you choose for prayer times and reminders,
 your language, theme and display options, your adhkar counts, the scores of your last 20 tajweed
@@ -111,7 +114,8 @@ time in Settings > "Share anonymous usage and crash reports"; nothing more is se
 - **Usage statistics:** the screens opened (by name, such as "reader" or "adhkar", never a page,
   group or code), and actions such as finishing onboarding, a page read or memorized, a review
   rating, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
-  round finished, a group khatm created or joined, a download started, the Premium screen viewed
+  round finished, a group khatm created or joined, a level reached or a badge earned,
+  points sharing turned on or off, a circle created or joined, a download started, the Premium screen viewed
   or a purchase. Each comes with short labels only (riwaya, reciter, plan, number of ayahs), and
   with your setup (language, riwaya, theme, text size, whether tajweed, memorization or Premium is
   on). Firebase adds a random app-instance ID, the app version, the phone model, Android version
@@ -138,9 +142,14 @@ Firebase: <https://firebase.google.com/support/privacy>.
 - **The members of a group khatm**, only for the groups you create or join: the group, who took
   and read each juz, and the members' display names. Never anything else. Leaving the group
   removes you from it.
+- **Your leaderboards**, only if you turn on sharing your points: the members of your circles
+  (joined with a private code), of your group khatms and your partner see your display name, your
+  points for the week and your total points (which give your level). Never which actions earned
+  them. Turning sharing off hides you from every board at once; leaving a circle removes you
+  from it.
 - **Service providers** that process data for us: Supabase (database and sign-in, servers in Ireland,
   European Union), RevenueCat (purchase status) and Google (sign-in, payments, Firebase Cloud
-  Messaging, which delivers group khatm notifications, and Firebase Analytics and Crashlytics,
+  Messaging, which delivers group khatm notifications and the weekly summary, and Firebase Analytics and Crashlytics,
   see above). They may use it only to provide their
   service to us.
 - Authorities, only if the law requires it.
@@ -154,7 +163,8 @@ We do **not** sell your data, share it for advertising, or use it to build adver
   crash reports are anonymous and can be turned off (see above).
 - No access to your contacts, photos or precise location, and no recording: the microphone is used
   only during a recitation check, a Tasmee'a session or a tajweed practice you start, on your phone (see above).
-- No public profiles and no messaging between users (only the teacher's short weekly note).
+- No public profiles, no public leaderboards (only circles you join with a code, your group
+  khatms and your partner) and no messaging between users (only the teacher's short weekly note).
 
 ## 4. Security
 
@@ -173,9 +183,10 @@ immediately and permanently.
 - **Delete everything:** Settings > Account and backup > **Delete my account and data**. Without
   the app, see <https://slimredtech.github.io/hifz-docs/delete-account/>.
 - **Export your data:** Settings > Account and backup > Export a backup file (a JSON file you keep).
-- **Stop sharing** with a teacher or partner at any time.
+- **Stop sharing** with a teacher or partner, or stop sharing your points on leaderboards
+  (Your points > Leaderboards), at any time.
 - **Notifications:** you can turn each kind off in the app (revision, prayer times, adhkar,
-  Ramadan, group khatm) or in Android settings, where each has its own channel.
+  Ramadan, group khatm, weekly summary) or in Android settings, where each has its own channel.
 - Depending on where you live (for example the GDPR in the EU), you may have the right to access,
   correct, delete or move your data, and to complain to your data protection authority. Write to
   us to exercise these rights.
