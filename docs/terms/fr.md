@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 5 novembre 2026_
+_Dernière mise à jour : 8 décembre 2026_
 
 Ces conditions s'appliquent à votre utilisation de Wird (« وِرد », anciennement Hifz Planner,
 « l'application »), développée par beyapps (« nous »). En utilisant l'application, vous les acceptez.
@@ -19,7 +19,7 @@ données est expliquée dans notre
 ## 1. L'application
 
 Wird est un compagnon quotidien pour les musulmans : mémorisation et révision du Coran, horaires de
-prière, adhkar, mushaf, Ramadan et khatm en groupe. Vous pouvez l'utiliser à des fins personnelles et
+prière, adhkar, mushaf, Ramadan, khatm en groupe, et des points avec des classements facultatifs. Vous pouvez l'utiliser à des fins personnelles et
 non commerciales. L'application n'est pas conçue pour les enfants de moins de 13 ans.
 
 ## 2. Votre compte
@@ -34,8 +34,8 @@ Vous pouvez supprimer votre compte à tout moment dans Paramètres > Compte et s
 
 ## 3. Fonctions gratuites et Premium
 
-Les horaires de prière, les adhkar, le mushaf, le Ramadan, le khatm en groupe et le programme de hifz
-complet sont gratuits. Premium est facultatif et ajoute les fonctions décrites dans l'application. Nous
+Les horaires de prière, les adhkar, le mushaf, le Ramadan, le khatm en groupe, les points et les
+classements, et le programme de hifz complet sont gratuits. Premium est facultatif et ajoute les fonctions décrites dans l'application. Nous
 pouvons modifier les fonctions incluses dans Premium, mais si nous retirons une fonction majeure d'une
 offre payante active, nous vous en informerons dans l'application.
 
@@ -62,17 +62,23 @@ offre payante active, nous vous en informerons dans l'application.
 ## 5. Utilisation acceptable
 
 Certaines fonctions permettent de partager du texte avec d'autres personnes : noms affichés, notes de
-l'enseignant et noms de groupes de khatm. Vous vous engagez à ne pas les utiliser, ni l'application en
+l'enseignant, noms de groupes de khatm et noms de cercles de classement. Vous vous engagez à ne pas les utiliser, ni l'application en
 général, pour :
 
 - publier un contenu injurieux, haineux, sexuel, menaçant ou illégal, ou harceler qui que ce soit ;
 - usurper l'identité de quelqu'un ou partager les informations privées d'une autre personne ;
-- manquer de respect au Coran, ou détourner les codes d'invitation et les groupes pour importuner autrui ;
+- manquer de respect au Coran, ou détourner les codes d'invitation, les groupes et les cercles pour importuner autrui ;
+- gonfler vos points par des moyens automatisés ou en modifiant l'application ;
 - attaquer ou surcharger le service, ou tenter d'accéder sans autorisation au service ou aux données
   d'autres utilisateurs ;
 - copier, revendre ou redistribuer l'application ou ses données, ou en extraire le contenu en masse.
 
 Pour signaler un utilisateur ou un contenu, écrivez-nous à l'adresse ci-dessous.
+
+Les points, niveaux et badges ne sont qu'un encouragement : ils n'ont aucune valeur monétaire, ne
+peuvent être ni échangés ni transférés, et ne disent rien de la valeur religieuse d'une action. Nous
+pouvons corriger ou retirer des points obtenus en violation de ces conditions, et changer la façon
+dont ils sont comptés.
 
 ## 6. Contenu religieux et horaires de prière
 
