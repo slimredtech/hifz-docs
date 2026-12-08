@@ -11,8 +11,8 @@ lang: fr
 _Dernière mise à jour : 8 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
-les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan et
-khatm en groupe. Elle est développée par beyapps (« nous »). Cette politique explique
+les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan,
+khatm en groupe, et des points avec des classements facultatifs entre personnes de votre choix. Elle est développée par beyapps (« nous »). Cette politique explique
 quelles données l'application utilise, pourquoi, où elles sont stockées, qui peut les voir et
 comment les supprimer.
 
@@ -25,19 +25,21 @@ vous pouvez les désactiver dans les Réglages.
 
 ### Stockées sur notre serveur (Supabase)
 
-| Donnée                                      | Ce que c'est                                                                                                                                                                                                                             | Pourquoi                                                                                       |
-| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Identifiant de compte                       | Un identifiant aléatoire créé au premier lancement (compte anonyme), sans information personnelle                                                                                                                                        | Sauvegarder et synchroniser votre progression                                                  |
-| Compte Google (seulement si vous le liez)   | Votre adresse e-mail, le profil de base fourni par Google (nom, lien de la photo) et l'identifiant du compte Google                                                                                                                      | Vous connecter sur un autre téléphone ; l'application n'affiche que l'e-mail                   |
-| Progression                                 | Pour chaque page : mémorisée ou non, depuis quand, son calendrier de révision et votre dernière note                                                                                                                                     | Planifier vos révisions quotidiennes                                                           |
-| Historique des révisions                    | La page, la date, le type et la note (Bien / Difficile / Oublié) de chaque révision                                                                                                                                                      | Calendrier, série et statistiques                                                              |
-| Réglages                                    | Objectifs quotidiens, sens de mémorisation, série, la prière ou l'heure choisie pour le rappel, et les rappels d'adhkar activés                                                                                                          | Retrouver vos réglages sur un nouveau téléphone                                                |
-| Jours d'activité                            | Les jours d'utilisation, le nombre de révisions, si le programme du jour a été terminé et les parties de l'application utilisées ce jour-là (hifz, Coran, prières, adhkar, Ramadan, khatm en groupe), jamais ce que vous avez lu ou prié | Série sur plusieurs téléphones ; mesurer, de façon agrégée, si l'application aide à persévérer |
-| Nom affiché (facultatif)                    | Un nom que vous pouvez choisir pour vos enseignants et partenaires (40 caractères au plus)                                                                                                                                               | Visible uniquement par les personnes liées                                                     |
-| Liens enseignant et partenaire (facultatif) | Avec qui vous êtes lié, codes d'invitation, objectifs de la semaine (pages et une note de 140 caractères au plus)                                                                                                                        | Mode enseignant et partenaire de motivation                                                    |
-| Khatm en groupe (facultatif)                | Les groupes que vous créez ou rejoignez (un nom de groupe de 40 caractères au plus, son code), et les juz pris et lus                                                                                                                    | Lire le Coran ensemble                                                                         |
-| Jeton de notification (khatm en groupe)     | Si vous êtes dans un khatm en groupe et autorisez les notifications : le jeton Firebase de ce téléphone et la langue de l'application                                                                                                    | Vous prévenir quand un membre lit un juz ou rejoint le groupe, et quand le khatm est terminé   |
-| Statut Premium                              | Premium actif ou non, le produit et sa date d'expiration                                                                                                                                                                                 | Débloquer les fonctions Premium                                                                |
+| Donnée                                      | Ce que c'est                                                                                                                                                                                                                                                                                | Pourquoi                                                                                       |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Identifiant de compte                       | Un identifiant aléatoire créé au premier lancement (compte anonyme), sans information personnelle                                                                                                                                                                                           | Sauvegarder et synchroniser votre progression                                                  |
+| Compte Google (seulement si vous le liez)   | Votre adresse e-mail, le profil de base fourni par Google (nom, lien de la photo) et l'identifiant du compte Google                                                                                                                                                                         | Vous connecter sur un autre téléphone ; l'application n'affiche que l'e-mail                   |
+| Progression                                 | Pour chaque page : mémorisée ou non, depuis quand, son calendrier de révision et votre dernière note                                                                                                                                                                                        | Planifier vos révisions quotidiennes                                                           |
+| Historique des révisions                    | La page, la date, le type et la note (Bien / Difficile / Oublié) de chaque révision                                                                                                                                                                                                         | Calendrier, série et statistiques                                                              |
+| Réglages                                    | Objectifs quotidiens, sens de mémorisation, série, la prière ou l'heure choisie pour le rappel, et les rappels d'adhkar activés                                                                                                                                                             | Retrouver vos réglages sur un nouveau téléphone                                                |
+| Jours d'activité                            | Les jours d'utilisation, le nombre de révisions, si le programme du jour a été terminé et les parties de l'application utilisées ce jour-là (hifz, Coran, prières, adhkar, Ramadan, khatm en groupe), jamais ce que vous avez lu ou prié                                                    | Série sur plusieurs téléphones ; mesurer, de façon agrégée, si l'application aide à persévérer |
+| Nom affiché (facultatif)                    | Un nom que vous pouvez choisir pour vos enseignants, partenaires, khatms en groupe et cercles de classement (40 caractères au plus)                                                                                                                                                         | Visible uniquement par les personnes liées ou avec qui vous partagez un groupe ou un cercle    |
+| Liens enseignant et partenaire (facultatif) | Avec qui vous êtes lié, codes d'invitation, objectifs de la semaine (pages et une note de 140 caractères au plus)                                                                                                                                                                           | Mode enseignant et partenaire de motivation                                                    |
+| Khatm en groupe (facultatif)                | Les groupes que vous créez ou rejoignez (un nom de groupe de 40 caractères au plus, son code), et les juz pris et lus                                                                                                                                                                       | Lire le Coran ensemble                                                                         |
+| Points                                      | Pour chaque jour : combien de fois vous avez fait chaque type d'action comptée (par exemple pages révisées, séries d'adhkar terminées, tours de tasbih), et un identifiant aléatoire par téléphone pour que deux téléphones ne comptent jamais deux fois. Jamais ce que vous lisez ou dites | Garder vos points, votre niveau et vos badges sur tous vos téléphones                          |
+| Classements et cercles (facultatif)         | Si vous partagez vos points, les cercles que vous créez ou rejoignez (un nom de 40 caractères au plus et son code), et si le résumé de la semaine est activé                                                                                                                                | Classer votre semaine parmi les personnes que vous avez choisies                               |
+| Jeton de notification (facultatif)          | Si vous êtes dans un khatm en groupe ou partagez vos points, et autorisez les notifications : le jeton Firebase de ce téléphone, la langue de l'application et le décalage du téléphone par rapport à UTC (par exemple +1 heure), jamais sa position                                        | Les nouvelles du khatm en groupe, et le résumé de la semaine le samedi matin à votre heure     |
+| Statut Premium                              | Premium actif ou non, le produit et sa date d'expiration                                                                                                                                                                                                                                    | Débloquer les fonctions Premium                                                                |
 
 **Restent uniquement sur votre téléphone :** la ville ou les coordonnées choisies pour les
 horaires de prière et les rappels, la langue, le thème et les options d'affichage, vos compteurs d'adhkar, les scores de vos 20 dernières vérifications de tajwid (ce qui a été lu et
@@ -122,7 +124,8 @@ statistiques anonymes et les rapports de plantage » ; plus rien n'est envoyé e
   « adhkar », jamais une page, un groupe ou un code), et des actions comme la fin de l'accueil,
   une page lue ou mémorisée, la note d'une révision, une récitation écoutée ou vérifiée, un verset
   ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, un khatm en groupe créé ou
-  rejoint, un téléchargement lancé, l'écran Premium consulté ou un achat. Chacune n'est
+  rejoint, un niveau atteint ou un badge obtenu, le partage des points activé ou désactivé, un
+  cercle créé ou rejoint, un téléchargement lancé, l'écran Premium consulté ou un achat. Chacune n'est
   accompagnée que de courtes étiquettes (riwaya, récitateur, formule, nombre de versets) et de
   votre configuration (langue, riwaya, thème, taille du texte, tajweed, mémorisation ou Premium
   activés). Firebase ajoute un identifiant aléatoire d'installation, la version de l'application,
@@ -151,10 +154,15 @@ Google traite ces données pour nous en tant que prestataire. Firebase conserve 
 - **Les membres d'un khatm en groupe**, seulement pour les groupes que vous créez ou rejoignez : le
   groupe, qui a pris et lu chaque juz, et le nom affiché des membres. Rien d'autre. Quitter le
   groupe vous en retire.
+- **Vos classements**, seulement si vous activez le partage de vos points : les membres de vos
+  cercles (rejoints avec un code privé), de vos khatms en groupe et votre partenaire voient votre
+  nom affiché, vos points de la semaine et votre total de points (qui donne votre niveau). Jamais
+  les actions qui les ont rapportés. Désactiver le partage vous retire aussitôt de tous les
+  classements ; quitter un cercle vous en retire.
 - **Les prestataires** qui traitent les données pour nous : Supabase (base de données et
   connexion, serveurs en Irlande, Union européenne), RevenueCat (statut des achats) et Google
   (connexion, paiements, Firebase Cloud Messaging, qui transmet les notifications du khatm en
-  groupe, et Firebase Analytics et Crashlytics, voir plus haut). Ils ne peuvent les utiliser que pour nous fournir leur service.
+  groupe et le résumé de la semaine, et Firebase Analytics et Crashlytics, voir plus haut). Ils ne peuvent les utiliser que pour nous fournir leur service.
 - Les autorités, uniquement si la loi l'exige.
 
 Nous ne **vendons pas** vos données, ne les partageons pas à des fins publicitaires et ne créons
@@ -169,8 +177,9 @@ pas de profils publicitaires.
 - Pas d'accès à vos contacts, photos ni à votre position précise, et aucun enregistrement : le micro
   ne sert que pendant une vérification de la récitation, un Tasmee'a ou un entraînement au tajwid que vous lancez, sur votre
   téléphone (voir plus haut).
-- Pas de profils publics ni de messagerie entre utilisateurs (seulement la courte note
-  hebdomadaire de l'enseignant).
+- Pas de profils publics, pas de classements publics (seulement les cercles rejoints avec un code,
+  vos khatms en groupe et votre partenaire) et pas de messagerie entre utilisateurs (seulement la
+  courte note hebdomadaire de l'enseignant).
 
 ## 4. Sécurité
 
@@ -191,9 +200,10 @@ section 1 est supprimé de notre serveur immédiatement et définitivement.
   Sans l'application : <https://slimredtech.github.io/hifz-docs/delete-account/>.
 - **Exporter vos données :** Réglages > Compte et sauvegarde > Exporter une sauvegarde (un fichier
   JSON que vous conservez).
-- **Arrêter le partage** avec un enseignant ou un partenaire à tout moment.
+- **Arrêter le partage** avec un enseignant ou un partenaire, ou le partage de vos points dans les
+  classements (Vos points > Classements), à tout moment.
 - **Notifications :** désactivez chaque type dans l'application (révision, prières, adhkar,
-  Ramadan, khatm en groupe) ou dans les paramètres Android, où chacun a son propre canal.
+  Ramadan, khatm en groupe, résumé de la semaine) ou dans les paramètres Android, où chacun a son propre canal.
 - Selon votre lieu de résidence (par exemple le RGPD dans l'UE), vous pouvez avoir le droit
   d'accéder à vos données, de les rectifier, de les supprimer ou de les récupérer, et de
   saisir votre autorité de protection des données (en France, la CNIL). Écrivez-nous pour exercer
