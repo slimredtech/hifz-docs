@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 5 November 2026_
+_Last updated: 8 December 2026_
 
 These terms apply to your use of Wird ("وِرد", formerly Hifz Planner, "the app"), developed by
 beyapps ("we"). By using the app, you agree to them. If you do not agree, please do not use the
@@ -18,7 +18,7 @@ app. How we handle your data is explained in our
 ## 1. The app
 
 Wird is a daily companion for Muslims: Quran memorization and revision, prayer times, adhkar, the
-mushaf, Ramadan and group khatm. You may use it for your own personal, non-commercial purposes. The
+mushaf, Ramadan, group khatm, and points with optional leaderboards. You may use it for your own personal, non-commercial purposes. The
 app is not designed for children under 13.
 
 ## 2. Your account
@@ -33,7 +33,8 @@ You can delete your account at any time in Settings > Account and backup, or by 
 
 ## 3. Free features and Premium
 
-Prayer times, adhkar, the mushaf, Ramadan, group khatm and the complete hifz planner are free.
+Prayer times, adhkar, the mushaf, Ramadan, group khatm, points and leaderboards, and the complete
+hifz planner are free.
 Premium is optional and adds features described in the app. We may change which features Premium
 includes, but if we remove a major feature from an active paid plan we will tell you in the app.
 
@@ -56,16 +57,22 @@ includes, but if we remove a major feature from an active paid plan we will tell
 
 ## 5. Acceptable use
 
-Some features let you share text with others: display names, teacher notes and group khatm names.
+Some features let you share text with others: display names, teacher notes, group khatm
+names and leaderboard circle names.
 You agree not to use them, or the app in general, to:
 
 - post anything abusive, hateful, sexual, threatening or illegal, or to harass anyone;
 - impersonate someone, or share another person's private information;
-- disrespect the Quran or misuse invite codes and groups to bother other people;
+- disrespect the Quran or misuse invite codes, groups and circles to bother other people;
+- inflate your points by automation or by tampering with the app;
 - attack, overload or try to gain unauthorized access to the service or other users' data;
 - copy, resell or redistribute the app or its data, or extract its content in bulk.
 
 To report a user or content, write to us at the address below.
+
+Points, levels and badges are only an encouragement: they have no monetary value, cannot be
+exchanged or transferred, and say nothing about the religious worth of any deed. We may correct
+or remove points earned by breaking these terms, and change how points are counted.
 
 ## 6. Religious content and prayer times
 
