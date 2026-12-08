@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 5 décembre 2026_
+_Dernière mise à jour : 8 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan et
@@ -40,7 +40,8 @@ vous pouvez les désactiver dans les Réglages.
 | Statut Premium                              | Premium actif ou non, le produit et sa date d'expiration                                                                                                                                                                                 | Débloquer les fonctions Premium                                                                |
 
 **Restent uniquement sur votre téléphone :** la ville ou les coordonnées choisies pour les
-horaires de prière et les rappels, la langue, le thème et les options d'affichage, vos compteurs d'adhkar, votre khatm, votre journal des jeûnes et vos rappels du Ramadan, les fichiers de
+horaires de prière et les rappels, la langue, le thème et les options d'affichage, vos compteurs d'adhkar, les scores de vos 20 dernières vérifications de tajwid (ce qui a été lu et
+les remarques par règle, jamais de son), votre khatm, votre journal des jeûnes et vos rappels du Ramadan, les fichiers de
 sauvegarde que vous exportez et les notifications programmées. Les heures de prière sont calculées
 sur le téléphone.
 
@@ -106,6 +107,10 @@ votre téléphone. L'écran reste allumé pendant l'écoute. Si vous partagez un
 contient des durées et les lettres phonétiques du modèle, jamais de son, et ne va que là où vous
 l'envoyez.
 
+L'**entraînement au tajwid** (lui aussi sur l'écran Hifz, Android) fonctionne exactement comme le
+Tasmee'a, pendant que vous lisez un passage choisi : le son est analysé sur votre téléphone au fur
+et à mesure et n'est jamais conservé.
+
 ### Statistiques d'utilisation et rapports de plantage (Firebase, Android)
 
 Pour corriger les plantages et voir quelles fonctions sont utilisées, l'application envoie des
@@ -162,7 +167,7 @@ pas de profils publicitaires.
   statistiques d'utilisation et les rapports de plantage sont anonymes et peuvent être désactivés
   (voir plus haut).
 - Pas d'accès à vos contacts, photos ni à votre position précise, et aucun enregistrement : le micro
-  ne sert que pendant une vérification de la récitation ou un Tasmee'a que vous lancez, sur votre
+  ne sert que pendant une vérification de la récitation, un Tasmee'a ou un entraînement au tajwid que vous lancez, sur votre
   téléphone (voir plus haut).
 - Pas de profils publics ni de messagerie entre utilisateurs (seulement la courte note
   hebdomadaire de l'enseignant).
