@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 5 December 2026_
+_Last updated: 8 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan and group khatm. It is
@@ -38,7 +38,8 @@ and crash reports (Firebase) help us improve the app; you can turn them off in S
 | Premium status                       | Whether Premium is active, the product and its expiry date                                                                                                                                                                    | To unlock Premium features                                                              |
 
 **Stays on your phone only:** the city or coordinates you choose for prayer times and reminders,
-your language, theme and display options, your adhkar counts, your Ramadan khatm, fasting log and Ramadan reminders, backup files you export, and your scheduled
+your language, theme and display options, your adhkar counts, the scores of your last 20 tajweed
+checks (what was read and the remarks per rule, never audio), your Ramadan khatm, fasting log and Ramadan reminders, backup files you export, and your scheduled
 notifications. Prayer times are calculated on the phone.
 
 **Your location (optional):** if you tap "Use my location", the app asks Android for your
@@ -98,6 +99,9 @@ goes: it is never saved, never sent, and never leaves your phone. The screen sta
 listens. If you share a test report, it holds timings and the model's phonetic letters, never
 audio, and goes only where you send it.
 
+**Tajweed practice** (also on the Hifz screen, Android) works exactly like Tasmee'a, while you read
+a passage you chose: the audio is analysed on your phone as it comes and never kept.
+
 ### Usage statistics and crash reports (Firebase, Android)
 
 To fix crashes and see which features are used, the app sends anonymous statistics to **Google
@@ -149,7 +153,7 @@ We do **not** sell your data, share it for advertising, or use it to build adver
 - No tracking across other apps or websites, and no advertising profiles. Usage statistics and
   crash reports are anonymous and can be turned off (see above).
 - No access to your contacts, photos or precise location, and no recording: the microphone is used
-  only during a recitation check or a Tasmee'a session you start, on your phone (see above).
+  only during a recitation check, a Tasmee'a session or a tajweed practice you start, on your phone (see above).
 - No public profiles and no messaging between users (only the teacher's short weekly note).
 
 ## 4. Security
