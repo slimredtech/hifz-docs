@@ -14,8 +14,8 @@ takes one or more juz, and the group finishes the khatm together.
 
 1. Install Wird from
    [Google Play](https://play.google.com/store/apps/details?id=com.beyapps.hifzplanner) (free).
-2. <a id="open-link" href="hifzplanner://khatm">Open the invitation in the app</a>, or in the app go
-   to **Settings > Group khatm** and enter the code.
+2. <a id="open-link" href="hifzplanner://khatm">Open the invitation in the app</a>, or in the app tap
+   **Group khatm** on Home and enter the code.
 
 No sign-up is needed. Members see the group, who took which juz, and the name each member chose.
 
@@ -26,8 +26,8 @@ plusieurs juz, et le groupe termine le khatm ensemble.
 
 1. Installez Wird depuis
    [Google Play](https://play.google.com/store/apps/details?id=com.beyapps.hifzplanner) (gratuit).
-2. Ouvrez l'invitation dans l'application (lien ci-dessus), ou allez dans **Réglages > Khatm en
-   groupe** et saisissez le code.
+2. Ouvrez l'invitation dans l'application (lien ci-dessus), ou touchez **Khatm en groupe** sur
+   l'accueil et saisissez le code.
 
 ## الانضمام إلى ختمة جماعية
 
@@ -38,7 +38,7 @@ plusieurs juz, et le groupe termine le khatm ensemble.
 
 1. ثبّت التطبيق من
    [Google Play](https://play.google.com/store/apps/details?id=com.beyapps.hifzplanner) (مجانًا).
-2. افتح الدعوة في التطبيق (الرابط أعلاه)، أو اذهب إلى **الإعدادات > ختمة جماعية** وأدخل الرمز.
+2. افتح الدعوة في التطبيق (الرابط أعلاه)، أو اضغط **ختمة جماعية** في الصفحة الرئيسية وأدخل الرمز.
 
 </div>
 
