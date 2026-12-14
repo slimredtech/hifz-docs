@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 8 December 2026_
+_Last updated: 14 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan, group khatm, and points
@@ -82,6 +82,23 @@ on your phone and are not included in your backups; you can remove them in Setti
 recitations. Privacy policies: Tarteel <https://tarteel.ai/privacy>, QuranicAudio
 <https://quranicaudio.com/privacy.html>, mp3quran.net <https://www.mp3quran.net/eng/privacy>;
 EveryAyah does not publish one.
+
+### Adhkar audio (OpenDua and Tarteel)
+
+When you listen to a dhikr, its recording is downloaded from **OpenDua** (`audio.opendua.org`), or
+from **Tarteel** (`audio-cdn.tarteel.ai`) for a Quran passage. Like any website, they receive your IP
+address and the name of the file requested. The app sends nothing else: no account identifier and no
+personal data. The files stay in your phone's cache. OpenDua's privacy policy:
+<https://opendua.org/privacy>.
+
+### Tafsir (jsDelivr)
+
+When you open a tafsir in the reader, its text is downloaded from **jsDelivr**
+(`cdn.jsdelivr.net`), a public file network, one passage at a time (the passage you open, and the next
+one ahead of time). Like any website, jsDelivr receives your IP address and the name of the file
+requested, which says which tafsir and which ayah. The app sends nothing else: no account identifier
+and no personal data. The files stay in your phone's cache. jsDelivr's privacy policy:
+<https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net>.
 
 ### Recitation check (microphone, on your phone)
 
