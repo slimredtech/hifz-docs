@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 8 décembre 2026_
+_Dernière mise à jour : 14 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan,
@@ -87,6 +87,23 @@ pas partie de vos sauvegardes ; vous pouvez les supprimer dans Paramètres > Ré
 Politiques de confidentialité : Tarteel <https://tarteel.ai/privacy>, QuranicAudio
 <https://quranicaudio.com/privacy.html>, mp3quran.net <https://www.mp3quran.net/eng/privacy> ;
 EveryAyah n'en publie pas.
+
+### Audio des adhkar (OpenDua et Tarteel)
+
+Quand vous écoutez un dhikr, l'enregistrement est téléchargé depuis **OpenDua**
+(`audio.opendua.org`), ou depuis **Tarteel** (`audio-cdn.tarteel.ai`) pour un passage du Coran. Comme
+tout site web, ils reçoivent votre adresse IP et le nom du fichier demandé. L'application n'envoie
+rien d'autre : ni identifiant de compte, ni donnée personnelle. Les fichiers restent dans le cache de
+votre téléphone. Politique de confidentialité d'OpenDua : <https://opendua.org/privacy>.
+
+### Tafsir (jsDelivr)
+
+Quand vous ouvrez un tafsir dans le lecteur, son texte est téléchargé depuis **jsDelivr**
+(`cdn.jsdelivr.net`), un réseau public de fichiers, un passage à la fois (celui que vous ouvrez, et le
+suivant à l'avance). Comme tout site web, jsDelivr reçoit votre adresse IP et le nom du fichier
+demandé, qui indique le tafsir et le verset. L'application n'envoie rien d'autre : ni identifiant de
+compte, ni donnée personnelle. Les fichiers restent dans le cache de votre téléphone. Politique de
+confidentialité de jsDelivr : <https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net>.
 
 ### Vérification de la récitation (micro, sur votre téléphone)
 
