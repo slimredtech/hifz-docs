@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 8 December 2026_
+_Last updated: 15 December 2026_
 
 These terms apply to your use of Wird ("وِرد", formerly Hifz Planner, "the app"), developed by
 beyapps ("we"). By using the app, you agree to them. If you do not agree, please do not use the
@@ -31,29 +31,26 @@ recoverable if you lose your phone.
 You can delete your account at any time in Settings > Account and backup, or by following
 [these steps](https://slimredtech.github.io/hifz-docs/delete-account/).
 
-## 3. Free features and Premium
+## 3. Free features
 
-Prayer times, adhkar, the mushaf, Ramadan, group khatm, points and leaderboards, and the complete
-hifz planner are free.
-Premium is optional and adds features described in the app. We may change which features Premium
-includes, but if we remove a major feature from an active paid plan we will tell you in the app.
+Every feature of the app is free. The only thing sold is an optional, one-time purchase, "Support the
+developer", which unlocks extra colours for the app.
 
 ## 4. Purchases
 
-- **Payment.** Premium is sold through Google Play as a monthly or yearly subscription or as a
-  one-time lifetime purchase. Google Play takes the payment, under its own terms. The price is shown
-  before you buy.
-- **Renewal.** Subscriptions renew automatically at the end of each period until you cancel. Cancel
-  in Google Play > Payments & subscriptions, at least 24 hours before the renewal date to avoid the
-  next charge. Premium stays active until the end of the period you paid for.
-- **Deleting your account or the app does not cancel a subscription.** Cancel it in Google Play.
-- **Free trial.** If a trial is offered, its length and the price that follows are shown before you
-  start. Cancel before the trial ends and you pay nothing.
-- **Price changes.** If a subscription price changes, Google Play notifies you as its rules require.
+- **What you buy.** "Support the developer" unlocks the app's extra colours. It is the purchase of
+  digital content, not a charitable donation, and it gives no other advantage.
+- **Payment.** It is sold through Google Play, which takes the payment under its own terms. The price
+  is shown before you buy. It is paid once: it is not a subscription.
+- **How long it lasts.** The colours stay unlocked for as long as we offer the app, and are tied to
+  your Google Play account: use "Restore my purchase" on a new phone. It is not a promise that the app
+  will exist forever.
 - **Refunds.** Refunds follow Google Play's refund policy, and any rights you have under the law
-  where you live. Write to us if something went wrong with a purchase and we will do what we can.
-- **Lifetime purchase.** It unlocks Premium for as long as we offer the app and is tied to your
-  Google Play account. It is not a promise that the app will exist forever.
+  where you live. Write to us if something went wrong with a purchase and we will do what we can. If
+  the purchase is refunded, the extra colours are locked again.
+- **Former Premium.** Premium is no longer sold, and everything it included is now free. If you still
+  have a Premium subscription, it renews until you cancel it in Google Play > Payments &
+  subscriptions; deleting your account or the app does not cancel it. Write to us about a refund.
 
 ## 5. Acceptable use
 
@@ -116,7 +113,7 @@ repeatedly breaks these terms, or remove the content concerned, in particular to
 The app is provided "as is" and "as available", without warranties of any kind, as far as the law
 allows. As far as the law allows, we are not liable for indirect or consequential loss, such as lost
 progress or a missed prayer or reminder, and our total liability for any claim is limited to what
-you paid us for Premium in the 12 months before it arose.
+you paid us in the 12 months before it arose.
 
 Nothing in these terms removes rights you have as a consumer that cannot be waived under the law
 where you live.
