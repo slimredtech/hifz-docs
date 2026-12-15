@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 14 décembre 2026_
+_Dernière mise à jour : 15 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan,
@@ -39,7 +39,6 @@ vous pouvez les désactiver dans les Réglages.
 | Points                                      | Pour chaque jour : combien de fois vous avez fait chaque type d'action comptée (par exemple pages révisées, séries d'adhkar terminées, tours de tasbih), et un identifiant aléatoire par téléphone pour que deux téléphones ne comptent jamais deux fois. Jamais ce que vous lisez ou dites | Garder vos points, votre niveau et vos badges sur tous vos téléphones                          |
 | Classements et cercles (facultatif)         | Si vous partagez vos points, les cercles que vous créez ou rejoignez (un nom de 40 caractères au plus et son code), et si le résumé de la semaine est activé                                                                                                                                | Classer votre semaine parmi les personnes que vous avez choisies                               |
 | Jeton de notification (facultatif)          | Si vous êtes dans un khatm en groupe ou partagez vos points, et autorisez les notifications : le jeton Firebase de ce téléphone, la langue de l'application et le décalage du téléphone par rapport à UTC (par exemple +1 heure), jamais sa position                                        | Les nouvelles du khatm en groupe, et le résumé de la semaine le samedi matin à votre heure     |
-| Statut Premium                              | Premium actif ou non, le produit et sa date d'expiration                                                                                                                                                                                                                                    | Débloquer les fonctions Premium                                                                |
 
 **Restent uniquement sur votre téléphone :** la ville ou les coordonnées choisies pour les
 horaires de prière et les rappels, la langue, le thème et les options d'affichage, vos compteurs d'adhkar, les scores de vos 20 dernières vérifications de tajwid (ce qui a été lu et
@@ -62,7 +61,8 @@ par l'hébergeur.
 
 Les paiements sont entièrement gérés par **Google Play** ; nous ne voyons jamais vos données
 bancaires. Nous utilisons **RevenueCat** pour vérifier vos achats. Il reçoit votre identifiant de
-compte aléatoire et votre historique d'achats (produit, dates, prix, pays/devise). Politique de
+compte aléatoire et votre historique d'achats (produit, dates, prix, pays/devise). Votre soutien à l'application est
+enregistré sur votre téléphone et chez eux, pas sur notre serveur. Politique de
 RevenueCat : <https://www.revenuecat.com/privacy>.
 
 ### Pages du mushaf (Tarteel)
@@ -142,10 +142,10 @@ statistiques anonymes et les rapports de plantage » ; plus rien n'est envoyé e
   une page lue ou mémorisée, la note d'une révision, une récitation écoutée ou vérifiée, un verset
   ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, un khatm en groupe créé ou
   rejoint, un niveau atteint ou un badge obtenu, le partage des points activé ou désactivé, un
-  cercle créé ou rejoint, un téléchargement lancé, l'écran Premium consulté ou un achat. Chacune n'est
-  accompagnée que de courtes étiquettes (riwaya, récitateur, formule, nombre de versets) et de
-  votre configuration (langue, riwaya, thème, taille du texte, tajweed, mémorisation ou Premium
-  activés). Firebase ajoute un identifiant aléatoire d'installation, la version de l'application,
+  cercle créé ou rejoint, un téléchargement lancé, l'écran de soutien consulté ou un achat. Chacune n'est
+  accompagnée que de courtes étiquettes (riwaya, récitateur, couleur, nombre de versets) et de
+  votre configuration (langue, riwaya, thème, taille du texte, couleur de l'application,
+  tajweed ou mémorisation activés, et si vous avez soutenu l'application). Firebase ajoute un identifiant aléatoire d'installation, la version de l'application,
   le modèle du téléphone, la version d'Android et un pays approximatif déduit de l'adresse IP.
 - **Rapports de plantage :** quand l'application plante ou qu'un écran échoue, l'erreur, sa trace,
   les derniers écrans ouverts, votre configuration (comme ci-dessus), le modèle du téléphone, la
@@ -164,7 +164,7 @@ Google traite ces données pour nous en tant que prestataire. Firebase conserve 
 - **Votre enseignant**, seulement si vous le rejoignez avec un code et acceptez l'écran de
   consentement : les pages mémorisées, la date et la note de chaque révision, votre série et vos
   jours actifs, et votre nom affiché. Jamais vos réglages, votre e-mail ni votre compte Google.
-  Vous pouvez arrêter le partage à tout moment (Réglages > Premium et partage > Enseignant et
+  Vous pouvez arrêter le partage à tout moment (Réglages > Compte et partage > Enseignant et
   partenaire) ; l'accès cesse immédiatement.
 - **Votre partenaire de motivation**, seulement si vous vous liez : votre nom affiché, votre série,
   si la journée est faite et votre dernier jour actif. Jamais vos pages, révisions ni e-mail.
@@ -226,7 +226,8 @@ section 1 est supprimé de notre serveur immédiatement et définitivement.
   saisir votre autorité de protection des données (en France, la CNIL). Écrivez-nous pour exercer
   ces droits.
 
-Achats : supprimer votre compte n'annule pas un abonnement. Annulez-le dans Google Play >
+Achats : s'il vous reste un abonnement Premium d'une ancienne version, supprimer votre compte ne
+l'annule pas. Annulez-le dans Google Play >
 Paiements et abonnements.
 
 ## 7. Enfants
