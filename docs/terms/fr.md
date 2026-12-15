@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 8 décembre 2026_
+_Dernière mise à jour : 15 décembre 2026_
 
 Ces conditions s'appliquent à votre utilisation de Wird (« وِرد », anciennement Hifz Planner,
 « l'application »), développée par beyapps (« nous »). En utilisant l'application, vous les acceptez.
@@ -32,32 +32,28 @@ compte Google, votre progression peut être irrécupérable en cas de perte de v
 Vous pouvez supprimer votre compte à tout moment dans Paramètres > Compte et sauvegarde, ou en suivant
 [ces étapes](https://slimredtech.github.io/hifz-docs/delete-account/).
 
-## 3. Fonctions gratuites et Premium
+## 3. Fonctions gratuites
 
-Les horaires de prière, les adhkar, le mushaf, le Ramadan, le khatm en groupe, les points et les
-classements, et le programme de hifz complet sont gratuits. Premium est facultatif et ajoute les fonctions décrites dans l'application. Nous
-pouvons modifier les fonctions incluses dans Premium, mais si nous retirons une fonction majeure d'une
-offre payante active, nous vous en informerons dans l'application.
+Toutes les fonctions de l'application sont gratuites. La seule chose vendue est un achat unique et
+facultatif, « Soutenir le développeur », qui débloque des couleurs supplémentaires.
 
 ## 4. Achats
 
-- **Paiement.** Premium est vendu via Google Play sous forme d'abonnement mensuel ou annuel, ou d'achat
-  unique à vie. Google Play encaisse le paiement, selon ses propres conditions. Le prix est affiché
-  avant l'achat.
-- **Renouvellement.** Les abonnements se renouvellent automatiquement à la fin de chaque période
-  jusqu'à leur résiliation. Résiliez dans Google Play > Paiements et abonnements, au moins 24 heures
-  avant la date de renouvellement pour éviter le prélèvement suivant. Premium reste actif jusqu'à la
-  fin de la période payée.
-- **Supprimer votre compte ou l'application ne résilie pas un abonnement.** Résiliez-le dans Google Play.
-- **Essai gratuit.** Si un essai est proposé, sa durée et le prix qui suit sont affichés avant de le
-  commencer. Résiliez avant la fin de l'essai et vous ne payez rien.
-- **Changement de prix.** Si le prix d'un abonnement change, Google Play vous prévient comme ses règles
-  le prévoient.
+- **Ce que vous achetez.** « Soutenir le développeur » débloque les couleurs supplémentaires de
+  l'application. C'est l'achat d'un contenu numérique, pas un don caritatif, et il ne donne aucun autre
+  avantage.
+- **Paiement.** Il est vendu via Google Play, qui encaisse le paiement selon ses propres conditions. Le
+  prix est affiché avant l'achat. Il est payé une seule fois : ce n'est pas un abonnement.
+- **Durée.** Les couleurs restent débloquées tant que nous proposons l'application, et sont liées à
+  votre compte Google Play : utilisez « Restaurer mon achat » sur un nouveau téléphone. Ce n'est pas une
+  promesse que l'application existera toujours.
 - **Remboursements.** Les remboursements suivent la politique de Google Play, ainsi que les droits que
   vous accorde la loi de votre pays. Écrivez-nous en cas de problème avec un achat et nous ferons notre
-  possible.
-- **Achat à vie.** Il débloque Premium tant que nous proposons l'application et il est lié à votre
-  compte Google Play. Ce n'est pas une promesse que l'application existera toujours.
+  possible. Si l'achat est remboursé, les couleurs supplémentaires sont de nouveau verrouillées.
+- **Ancien Premium.** Premium n'est plus vendu, et tout ce qu'il comprenait est maintenant gratuit. S'il
+  vous reste un abonnement Premium, il se renouvelle jusqu'à sa résiliation dans Google Play > Paiements
+  et abonnements ; supprimer votre compte ou l'application ne le résilie pas. Écrivez-nous pour un
+  remboursement.
 
 ## 5. Utilisation acceptable
 
@@ -128,7 +124,7 @@ protéger les autres utilisateurs.
 L'application est fournie « en l'état » et « selon sa disponibilité », sans garantie d'aucune sorte,
 dans les limites permises par la loi. Dans ces mêmes limites, nous ne sommes pas responsables des pertes
 indirectes, comme une progression perdue ou une prière ou un rappel manqué, et notre responsabilité
-totale pour toute réclamation est limitée à ce que vous nous avez payé pour Premium au cours des 12 mois
+totale pour toute réclamation est limitée à ce que vous nous avez payé au cours des 12 mois
 précédents.
 
 Rien dans ces conditions ne supprime les droits de consommateur auxquels vous ne pouvez pas renoncer
