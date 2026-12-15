@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 14 December 2026_
+_Last updated: 15 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan, group khatm, and points
@@ -38,7 +38,6 @@ and crash reports (Firebase) help us improve the app; you can turn them off in S
 | Points                               | For each day: how many times you did each kind of counted action (for example pages reviewed, adhkar sets finished, tasbih rounds), and a random ID for each of your phones so that two phones never count twice. Never what you read or said | To keep your points, level and badges on all your phones                                |
 | Leaderboards and circles (optional)  | Whether you share your points, the circles you create or join (a name of up to 40 characters and its code), and whether the weekly summary is on                                                                                              | To rank your week among people you chose                                                |
 | Notification token (optional)        | If you are in a group khatm or share your points, and allow notifications: this phone's Firebase notification token, the app's language and the phone's difference from UTC (for example +1 hour), never its location                         | Group khatm news, and the weekly summary on Saturday morning at your local time         |
-| Premium status                       | Whether Premium is active, the product and its expiry date                                                                                                                                                                                    | To unlock Premium features                                                              |
 
 **Stays on your phone only:** the city or coordinates you choose for prayer times and reminders,
 your language, theme and display options, your adhkar counts, the scores of your last 20 tajweed
@@ -59,7 +58,8 @@ out your location, and they are kept only for a limited period set by the provid
 
 Payments are handled entirely by **Google Play**; we never see your card details. We use
 **RevenueCat** to check your purchases. It receives your random account identifier and your
-purchase history (product, dates, price, country/currency). See RevenueCat's privacy policy:
+purchase history (product, dates, price, country/currency). Whether you supported the app is kept on
+your phone and with them, not on our server. See RevenueCat's privacy policy:
 <https://www.revenuecat.com/privacy>.
 
 ### Mushaf pages (Tarteel)
@@ -132,10 +132,10 @@ time in Settings > "Share anonymous usage and crash reports"; nothing more is se
   group or code), and actions such as finishing onboarding, a page read or memorized, a review
   rating, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
   round finished, a group khatm created or joined, a level reached or a badge earned,
-  points sharing turned on or off, a circle created or joined, a download started, the Premium screen viewed
-  or a purchase. Each comes with short labels only (riwaya, reciter, plan, number of ayahs), and
-  with your setup (language, riwaya, theme, text size, whether tajweed, memorization or Premium is
-  on). Firebase adds a random app-instance ID, the app version, the phone model, Android version
+  points sharing turned on or off, a circle created or joined, a download started, the support screen viewed
+  or a purchase. Each comes with short labels only (riwaya, reciter, colour, number of ayahs), and
+  with your setup (language, riwaya, theme, text size, app colour, whether tajweed or
+  memorization is on, and whether you supported the app). Firebase adds a random app-instance ID, the app version, the phone model, Android version
   and an approximate country derived from the IP address.
 - **Crash reports:** when the app crashes or a screen fails, the error, its stack trace, the last
   screens opened, your setup (as above), the phone model, Android version and free memory.
@@ -153,7 +153,7 @@ Firebase: <https://firebase.google.com/support/privacy>.
 - **Your teacher**, only if you join one with an invite code and accept the consent screen: the
   pages you memorized, the date and rating of each review, your streak and active days, and your
   display name. Never your settings, email or Google account. You can stop sharing at any time
-  (Settings > Premium and sharing > Teacher and partner); access ends immediately.
+  (Settings > Account and sharing > Teacher and partner); access ends immediately.
 - **Your accountability partner**, only if you link with one: your display name, your streak,
   whether today is done, and your last active day. Never your pages, reviews or email.
 - **The members of a group khatm**, only for the groups you create or join: the group, who took
@@ -208,8 +208,8 @@ immediately and permanently.
   correct, delete or move your data, and to complain to your data protection authority. Write to
   us to exercise these rights.
 
-Purchases: deleting your account does not cancel a subscription. Cancel it in Google Play >
-Payments & subscriptions.
+Purchases: if you still have a Premium subscription from an older version, deleting your account does
+not cancel it. Cancel it in Google Play > Payments & subscriptions.
 
 ## 7. Children
 
