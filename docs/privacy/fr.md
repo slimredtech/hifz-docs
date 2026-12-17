@@ -139,7 +139,7 @@ statistiques anonymes et les rapports de plantage » ; plus rien n'est envoyé e
 
 - **Statistiques d'utilisation :** les écrans ouverts (par leur nom, comme « lecteur » ou
   « adhkar », jamais une page, un groupe ou un code), et des actions comme la fin de l'accueil,
-  une page lue ou mémorisée, la note d'une révision, une récitation écoutée ou vérifiée, un verset
+  une page lue ou mémorisée, la note d'une révision, le temps d'ouverture de l'application, une récitation écoutée ou vérifiée, un verset
   ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, un khatm en groupe créé ou
   rejoint, un niveau atteint ou un badge obtenu, le partage des points activé ou désactivé, un
   cercle créé ou rejoint, un téléchargement lancé, l'écran de soutien consulté ou un achat. Chacune n'est
