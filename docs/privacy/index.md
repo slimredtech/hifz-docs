@@ -130,7 +130,7 @@ time in Settings > "Share anonymous usage and crash reports"; nothing more is se
 
 - **Usage statistics:** the screens opened (by name, such as "reader" or "adhkar", never a page,
   group or code), and actions such as finishing onboarding, a page read or memorized, a review
-  rating, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
+  rating, how long the app takes to open, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
   round finished, a group khatm created or joined, a level reached or a badge earned,
   points sharing turned on or off, a circle created or joined, a download started, the support screen viewed
   or a purchase. Each comes with short labels only (riwaya, reciter, colour, number of ayahs), and
