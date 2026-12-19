@@ -57,12 +57,15 @@ _آخر تحديث: 15 ديسمبر 2026_
 من مشترياتك، فيتلقّى معرّف حسابك العشوائي وسجل مشترياتك (المنتج والتواريخ والسعر والبلد/العملة). ويُحفظ كونك من داعمي التطبيق على هاتفك ولديهم، لا على خادمنا. سياسة
 RevenueCat: <https://www.revenuecat.com/privacy>.
 
-### صفحات المصحف (Tarteel)
+### صفحات المصحف (Tarteel وGitHub)
 
 تُحمَّل صفحات المصحف (خطوطها) من المكتبة القرآنية الشاملة التابعة لـ **Tarteel** (`static-cdn.tarteel.ai`)،
 وذلك عندما تختار تحميلها أو عند فتح الصفحة أول مرة. وكأي موقع إلكتروني، يتلقّى Tarteel عنوان IP الخاص بك واسم
 الملف المطلوب. لا يرسل التطبيق شيئًا آخر: لا معرّف حساب ولا أي بيانات شخصية. سياسة الخصوصية لدى Tarteel:
 <https://tarteel.ai/privacy>.
+
+وتُحمَّل صفحات مصحف ورش بالطريقة نفسها من **GitHub** (`github.com`، إصدار التطبيق نفسه). بيان خصوصية GitHub:
+<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
 ### تلاوات القرآن (Tarteel وQuranicAudio وmp3quran.net وEveryAyah)
 
