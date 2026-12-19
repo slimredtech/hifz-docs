@@ -62,13 +62,17 @@ purchase history (product, dates, price, country/currency). Whether you supporte
 your phone and with them, not on our server. See RevenueCat's privacy policy:
 <https://www.revenuecat.com/privacy>.
 
-### Mushaf pages (Tarteel)
+### Mushaf pages (Tarteel and GitHub)
 
 The pages of the mushaf (their fonts) are downloaded from **Tarteel**'s Quranic Universal Library
 (`static-cdn.tarteel.ai`), when you choose to download them or the first time you open a page. Like
 any website, Tarteel receives your IP address and the name of the file requested. The app sends
 nothing else: no account identifier and no personal data. Tarteel's privacy policy:
 <https://tarteel.ai/privacy>.
+
+The Warsh mushaf's pages come, in the same way, from **GitHub** (`github.com`, the app's own release).
+GitHub's privacy statement:
+<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
 ### Quran recitations (Tarteel, QuranicAudio, mp3quran.net and EveryAyah)
 
