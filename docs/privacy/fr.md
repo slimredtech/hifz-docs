@@ -8,7 +8,7 @@ lang: fr
 
 [English](../) · **Français** · [العربية](../ar/)
 
-_Dernière mise à jour : 15 décembre 2026_
+_Dernière mise à jour : 22 décembre 2026_
 
 Wird (« وِرد », anciennement Hifz Planner, « l'application ») est un compagnon quotidien pour
 les musulmans : mémorisation et révision du Coran, horaires de prière, adhkar, mushaf, Ramadan,
@@ -35,21 +35,21 @@ vous pouvez les désactiver dans les Réglages.
 | Jours d'activité                            | Les jours d'utilisation, le nombre de révisions, si le programme du jour a été terminé et les parties de l'application utilisées ce jour-là (hifz, Coran, prières, adhkar, Ramadan, khatm en groupe), jamais ce que vous avez lu ou prié                                                    | Série sur plusieurs téléphones ; mesurer, de façon agrégée, si l'application aide à persévérer |
 | Nom affiché (facultatif)                    | Un nom que vous pouvez choisir pour vos enseignants, partenaires, khatms en groupe et cercles de classement (40 caractères au plus)                                                                                                                                                         | Visible uniquement par les personnes liées ou avec qui vous partagez un groupe ou un cercle    |
 | Liens enseignant et partenaire (facultatif) | Avec qui vous êtes lié, codes d'invitation, objectifs de la semaine (pages et une note de 140 caractères au plus)                                                                                                                                                                           | Mode enseignant et partenaire de motivation                                                    |
-| Khatm en groupe (facultatif)                | Les groupes que vous créez ou rejoignez (un nom de groupe de 40 caractères au plus, son code), et les juz pris et lus                                                                                                                                                                       | Lire le Coran ensemble                                                                         |
+| Khatm en groupe (facultatif)                | Les groupes que vous créez ou rejoignez (un nom de groupe de 40 caractères au plus, son code, la date de fin souhaitée, son organisateur), et les juz pris et lus, avec leur date                                                                                                           | Lire le Coran ensemble                                                                         |
 | Points                                      | Pour chaque jour : combien de fois vous avez fait chaque type d'action comptée (par exemple pages révisées, séries d'adhkar terminées, tours de tasbih), et un identifiant aléatoire par téléphone pour que deux téléphones ne comptent jamais deux fois. Jamais ce que vous lisez ou dites | Garder vos points, votre niveau et vos badges sur tous vos téléphones                          |
 | Classements et cercles (facultatif)         | Si vous partagez vos points, les cercles que vous créez ou rejoignez (un nom de 40 caractères au plus et son code), et si le résumé de la semaine est activé                                                                                                                                | Classer votre semaine parmi les personnes que vous avez choisies                               |
 | Jeton de notification (facultatif)          | Si vous êtes dans un khatm en groupe ou partagez vos points, et autorisez les notifications : le jeton Firebase de ce téléphone, la langue de l'application et le décalage du téléphone par rapport à UTC (par exemple +1 heure), jamais sa position                                        | Les nouvelles du khatm en groupe, et le résumé de la semaine le samedi matin à votre heure     |
 
 **Restent uniquement sur votre téléphone :** la ville ou les coordonnées choisies pour les
 horaires de prière et les rappels, la langue, le thème et les options d'affichage, vos compteurs d'adhkar, les scores de vos 20 dernières vérifications de tajwid (ce qui a été lu et
-les remarques par règle, jamais de son), votre khatm, votre journal des jeûnes et vos rappels du Ramadan, les fichiers de
+les remarques par règle, jamais de son), la page atteinte dans le juz d'un groupe et son rappel, l'invitation de groupe depuis laquelle l'application a été installée (lue une fois auprès de Google Play), votre khatm, votre journal des jeûnes et vos rappels du Ramadan, les fichiers de
 sauvegarde que vous exportez et les notifications programmées. Les heures de prière sont calculées
 sur le téléphone.
 
 **Votre position (facultatif) :** si vous touchez « Utiliser ma position », l'application demande
-une fois à Android votre position approximative, sur le téléphone, pour trouver la ville la plus
-proche. Seule cette ville (ou, loin de toute ville de la liste, des coordonnées arrondies à environ
-un kilomètre) est conservée, sur le téléphone ; votre position n'est jamais envoyée, ni à nous ni à
+une fois à Android votre position approximative, sur le téléphone, pour calculer les heures de prière
+là où vous êtes. Seules des coordonnées arrondies à environ un kilomètre, et le nom de la ville de la
+liste la plus proche, sont conservés, sur le téléphone ; votre position n'est jamais envoyée, ni à nous ni à
 personne. L'application ne peut lire ni votre position précise ni votre position en arrière-plan.
 
 **Données techniques :** comme tout service en ligne, notre hébergeur traite votre adresse IP et
@@ -144,7 +144,7 @@ statistiques anonymes et les rapports de plantage » ; plus rien n'est envoyé e
 - **Statistiques d'utilisation :** les écrans ouverts (par leur nom, comme « lecteur » ou
   « adhkar », jamais une page, un groupe ou un code), et des actions comme la fin de l'accueil,
   une page lue ou mémorisée, la note d'une révision, le temps d'ouverture de l'application, une récitation écoutée ou vérifiée, un verset
-  ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, un khatm en groupe créé ou
+  ou un dhikr partagé, une série d'adhkar ou un tour de tasbih terminé, une invitation partagée, un juz pris ou lu, un khatm en groupe recommencé, créé ou
   rejoint, un niveau atteint ou un badge obtenu, le partage des points activé ou désactivé, un
   cercle créé ou rejoint, un téléchargement lancé, l'écran de soutien consulté ou un achat. Chacune n'est
   accompagnée que de courtes étiquettes (riwaya, récitateur, couleur, nombre de versets) et de
