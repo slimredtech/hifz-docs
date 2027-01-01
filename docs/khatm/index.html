@@ -1,0 +1,925 @@
+<!doctype html>
+<!--
+  The invite page of a group khatm: https://slimredtech.github.io/hifz-docs/khatm/?code=CODE
+  Plain HTML on purpose (no Jekyll front matter), so GitHub Pages serves it as it is, without the
+  site's theme. Colours follow src/theme/palette.ts; fonts and pictures sit next to this file.
+-->
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Join a group khatm | Wird</title>
+    <meta
+      name="description"
+      content="You are invited to read the whole Quran together in Wird. Each person takes one or more of the 30 juz."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#cde7f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#163042" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://slimredtech.github.io/hifz-docs/khatm/" />
+    <link rel="icon" type="image/png" href="icon.png" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wird" />
+    <meta property="og:title" content="Join a group khatm · انضم إلى ختمة جماعية" />
+    <meta
+      property="og:description"
+      content="Read the whole Quran together in Wird. Lisez tout le Coran ensemble. اقرؤوا القرآن كاملًا معًا."
+    />
+    <meta property="og:image" content="https://slimredtech.github.io/hifz-docs/khatm/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="outfit-600.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face {
+        font-family: Outfit;
+        font-weight: 400;
+        font-display: swap;
+        src: url(outfit-400.woff2) format('woff2');
+      }
+      @font-face {
+        font-family: Outfit;
+        font-weight: 600;
+        font-display: swap;
+        src: url(outfit-600.woff2) format('woff2');
+      }
+      @font-face {
+        font-family: Cairo;
+        font-weight: 400;
+        font-display: swap;
+        src: url(cairo-400.woff2) format('woff2');
+        unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
+      }
+      @font-face {
+        font-family: Cairo;
+        font-weight: 600;
+        font-display: swap;
+        src: url(cairo-600.woff2) format('woff2');
+        unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
+      }
+
+      :root {
+        color-scheme: light dark;
+        --background: #ecf0f2;
+        --surface: #ffffff;
+        --surface-alt: #f1f4f6;
+        --border: #d9e1e5;
+        --text: #16191c;
+        --muted: #626c75;
+        --link: #146aaa;
+        --sky: #d6ecfa;
+        --on-sky: #0b3a5a;
+        --success: #23845b;
+        --mint: #d5eee3;
+        --slate: #dce6ea;
+        --ink: #1c1f22;
+        --on-ink: #ffffff;
+        --hero: #cde7f7;
+        --on-hero-muted: #4a6476;
+        --hero-tile: #e5f2fb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #101315;
+          --surface: #1a1f22;
+          --surface-alt: #242a2e;
+          --border: #2f373c;
+          --text: #ecf0f2;
+          --muted: #9aa6ae;
+          --link: #5cbdf5;
+          --sky: #16354a;
+          --on-sky: #cfeafb;
+          --success: #6bd3a2;
+          --mint: #1a3a2f;
+          --slate: #26323a;
+          --ink: #ecf0f2;
+          --on-ink: #101315;
+          --hero: #163042;
+          --on-hero-muted: #9cc3da;
+          --hero-tile: #1e3d52;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        font:
+          400 1.0625rem/1.55 Outfit,
+          Cairo,
+          system-ui,
+          sans-serif;
+      }
+      :lang(ar) {
+        line-height: 1.8;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      ol,
+      ul {
+        margin: 0;
+      }
+      ol,
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 600;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+        line-height: 1.25;
+      }
+      h3 {
+        font-size: 1.125rem;
+        line-height: 1.4;
+      }
+      h2:lang(ar) {
+        line-height: 1.5;
+      }
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 3px solid var(--link);
+        outline-offset: 3px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .wrap {
+        width: min(100% - 2.5rem, 66rem);
+        margin-inline: auto;
+      }
+      .icon {
+        flex: none;
+        width: 1.25rem;
+        height: 1.25rem;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      /* Hero: the app's Home band, with the mosques on its horizon. */
+      .hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background: var(--hero);
+        border-radius: 0 0 2rem 2rem;
+      }
+      .skyline {
+        position: absolute;
+        z-index: -1;
+        /* Behind the headline on a phone, where the card covers the ground. */
+        top: 4.25rem;
+        left: 50%;
+        width: max(100%, 30rem);
+        max-width: 52rem;
+        aspect-ratio: 1080 / 600;
+        transform: translateX(-50%);
+        background: var(--on-hero-muted);
+        opacity: 0.26;
+        -webkit-mask: url(skyline.png) center / 100% 100% no-repeat;
+        mask: url(skyline.png) center / 100% 100% no-repeat;
+      }
+      .top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding-block: 1rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        font-size: 1.25rem;
+        font-weight: 600;
+      }
+      .brand img {
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 0.75rem;
+      }
+      .languages {
+        display: flex;
+        padding: 0.1875rem;
+        border-radius: 999px;
+        background: var(--hero-tile);
+      }
+      .languages button {
+        min-width: 2.75rem;
+        min-height: 2.75rem;
+        padding-inline: 0.75rem;
+        border: 0;
+        border-radius: 999px;
+        background: none;
+        color: var(--on-hero-muted);
+        font-size: 0.9375rem;
+        line-height: 1;
+      }
+      .languages button[aria-pressed='true'] {
+        background: var(--surface);
+        color: var(--text);
+        font-weight: 600;
+      }
+      .hero-body {
+        display: grid;
+        gap: 2rem;
+        padding-block: 1.75rem 2.5rem;
+      }
+      h1 {
+        font-size: clamp(2.125rem, 1.5rem + 3vw, 3.5rem);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
+      h1:lang(ar) {
+        line-height: 1.45;
+        letter-spacing: 0;
+      }
+      .lead {
+        margin-block-start: 1rem;
+        max-width: 32rem;
+        font-size: 1.1875rem;
+      }
+
+      /* The invitation. */
+      .invitation {
+        padding: 1.5rem;
+        border-radius: 1.75rem;
+        background: var(--surface);
+      }
+      .code-label {
+        color: var(--muted);
+      }
+      .code-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        margin-block-end: 1.25rem;
+      }
+      .code {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        font-size: clamp(1.625rem, 1.3rem + 1.6vw, 2.125rem);
+        font-weight: 600;
+        line-height: 1.3;
+        letter-spacing: 0.08em;
+      }
+      .copy {
+        display: inline-flex;
+        flex: none;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2.75rem;
+        padding-inline: 1rem;
+        border: 0;
+        border-radius: 999px;
+        background: var(--surface-alt);
+        font-size: 0.9375rem;
+      }
+      .no-code {
+        margin-block-end: 1.25rem;
+      }
+      .button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        min-height: 3.5rem;
+        padding: 0.75rem 1.25rem;
+        border-radius: 1.75rem;
+        font-weight: 600;
+        line-height: 1.3;
+        text-align: center;
+        text-decoration: none;
+        transition: opacity 0.15s;
+      }
+      .button:hover {
+        opacity: 0.88;
+      }
+      .button.main {
+        background: var(--ink);
+        color: var(--on-ink);
+      }
+      .button.second {
+        margin-block-start: 0.75rem;
+        background: var(--sky);
+        color: var(--on-sky);
+      }
+      .note {
+        margin-block-start: 1rem;
+        color: var(--muted);
+        font-size: 0.9375rem;
+        text-align: center;
+      }
+      .nothing {
+        margin-block-start: 0.75rem;
+        padding: 0.75rem 1rem;
+        border-radius: 1rem;
+        background: var(--surface-alt);
+        font-size: 0.9375rem;
+      }
+
+      /* How it works, next to the board of 30 juz as the app shows it. */
+      .how {
+        display: grid;
+        gap: 2rem;
+        padding-block: 3.5rem;
+      }
+      .steps {
+        display: grid;
+        gap: 1.5rem;
+        margin-block-start: 1.5rem;
+      }
+      .steps li {
+        display: grid;
+        grid-template-columns: 2.5rem 1fr;
+        gap: 1rem;
+      }
+      .number {
+        display: grid;
+        place-items: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        background: var(--sky);
+        color: var(--on-sky);
+        font-weight: 600;
+        line-height: 1;
+      }
+      .steps h3 {
+        padding-block-start: 0.4rem;
+      }
+      .steps p {
+        margin-block-start: 0.25rem;
+        color: var(--muted);
+      }
+      .board {
+        align-self: start;
+        margin: 0;
+        padding: 1.5rem;
+        border-radius: 1.75rem;
+        background: var(--surface);
+      }
+      .board-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.25rem 1rem;
+      }
+      .board-head span {
+        color: var(--muted);
+        font-size: 0.9375rem;
+      }
+      .juz {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 0.5rem;
+        margin-block: 1.125rem;
+      }
+      .juz li {
+        display: grid;
+        place-items: center;
+        aspect-ratio: 1;
+        max-height: 4rem;
+        width: 100%;
+        border-radius: 0.875rem;
+        background: var(--slate);
+        font-weight: 600;
+        line-height: 1;
+      }
+      .juz .read,
+      .swatch.read {
+        background: var(--mint);
+      }
+      .juz .read {
+        color: var(--success);
+      }
+      .juz .mine,
+      .swatch.mine {
+        background: var(--sky);
+      }
+      .juz .mine {
+        color: var(--on-sky);
+        box-shadow: inset 0 0 0 2px var(--link);
+      }
+      .juz .free,
+      .swatch.free {
+        background: none;
+        box-shadow: inset 0 0 0 1px var(--border);
+      }
+      .juz .free {
+        color: var(--muted);
+        font-weight: 400;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.375rem 1.125rem;
+        color: var(--muted);
+        font-size: 0.9375rem;
+      }
+      .legend li {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .swatch {
+        width: 0.875rem;
+        height: 0.875rem;
+        border-radius: 0.25rem;
+        background: var(--slate);
+      }
+
+      /* What joining means for the reader's privacy. */
+      .trust {
+        display: grid;
+        gap: 1.5rem;
+        padding: 2rem 1.5rem;
+        border-radius: 1.75rem;
+        background: var(--mint);
+      }
+      .trust-list {
+        display: grid;
+        gap: 1rem;
+      }
+      .trust-list li {
+        display: flex;
+        gap: 0.75rem;
+      }
+      .trust-list .icon {
+        margin-block-start: 0.2em;
+        color: var(--success);
+      }
+      .trust-list a {
+        color: inherit;
+      }
+
+      .about {
+        display: flex;
+        align-items: flex-start;
+        gap: 1.25rem;
+        padding-block: 3.5rem;
+      }
+      .about img {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 1.125rem;
+      }
+      .about p {
+        margin-block-start: 0.5rem;
+        max-width: 42rem;
+        color: var(--muted);
+      }
+
+      footer {
+        border-block-start: 1px solid var(--border);
+      }
+      footer .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1.5rem;
+        padding-block: 1.25rem 2rem;
+      }
+      footer a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        color: var(--muted);
+        font-size: 0.9375rem;
+      }
+
+      @media (min-width: 52rem) {
+        .skyline {
+          top: auto;
+          bottom: 0;
+        }
+        .hero-body {
+          grid-template-columns: 1.15fr 1fr;
+          align-items: center;
+          gap: 4rem;
+          padding-block: 3rem 5rem;
+        }
+        .invitation {
+          padding: 2rem;
+        }
+        .how {
+          grid-template-columns: 1fr 1fr;
+          gap: 4rem;
+          padding-block: 5rem;
+        }
+        .board {
+          padding: 2rem;
+        }
+        .trust {
+          grid-template-columns: 1fr 1.4fr;
+          gap: 4rem;
+          padding: 3rem;
+        }
+        .about {
+          padding-block: 4.5rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .button {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Words for French and Arabic are in the script below, under the same data-t names. -->
+    <main>
+      <div class="hero">
+        <div class="skyline" aria-hidden="true"></div>
+        <div class="wrap">
+          <header class="top">
+            <div class="brand">
+              <img src="icon.png" width="40" height="40" alt="" />
+              <span data-t="name">Wird</span>
+            </div>
+            <div class="languages" role="group" aria-label="Language · Langue · اللغة">
+              <button type="button" lang="en" data-language="en" aria-pressed="true">
+                English
+              </button>
+              <button type="button" lang="fr" data-language="fr" aria-pressed="false">
+                Français
+              </button>
+              <button type="button" lang="ar" data-language="ar" aria-pressed="false">
+                العربية
+              </button>
+            </div>
+          </header>
+          <div class="hero-body">
+            <div>
+              <h1 data-t="title">You’re invited to a group khatm</h1>
+              <p class="lead" data-t="lead">
+                Read the whole Quran together. Each person takes one or more of the 30 juz, and you
+                finish the khatm as a group.
+              </p>
+            </div>
+            <div class="invitation">
+              <div id="with-code" hidden>
+                <p class="code-label" data-t="codeLabel">Your group’s code</p>
+                <div class="code-row">
+                  <strong class="code" id="code" dir="ltr"></strong>
+                  <button type="button" class="copy" id="copy">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="8" y="8" width="13" height="13" rx="3" />
+                      <path d="M16 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2" />
+                    </svg>
+                    <span id="copy-label" aria-live="polite" data-t="copy">Copy</span>
+                  </button>
+                </div>
+              </div>
+              <p class="no-code" id="without-code" data-t="noCode">
+                This link has no group code. Ask the person who invited you to send the invitation
+                again, or to give you the code.
+              </p>
+              <a
+                class="button main"
+                data-store
+                href="https://play.google.com/store/apps/details?id=com.beyapps.hifzplanner"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m-5-5 5 5 5-5M5 20h14" />
+                </svg>
+                <span data-t="install">Install from Google Play</span>
+              </a>
+              <a class="button second" id="open" href="hifzplanner://khatm">
+                <span data-t="open">I have Wird, open the invitation</span>
+              </a>
+              <p class="nothing" id="nothing" role="status" hidden></p>
+              <p class="note" data-t="note">Free, for Android phones and tablets</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <section class="how" aria-labelledby="how-title">
+          <div>
+            <h2 id="how-title" data-t="howTitle">How to join</h2>
+            <ol class="steps">
+              <li>
+                <span class="number" aria-hidden="true">1</span>
+                <div>
+                  <h3 data-t="step1">Install Wird</h3>
+                  <p data-t="step1Body">
+                    Use the button on this page. Wird then opens your invitation by itself after its
+                    short set-up.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="number" aria-hidden="true">2</span>
+                <div>
+                  <h3 data-t="step2">Join the group</h3>
+                  <p data-t="step2Body">
+                    If the invitation doesn’t open, tap Group khatm on Home, then Join with a code.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="number" aria-hidden="true">3</span>
+                <div>
+                  <h3 data-t="step3">Choose your juz</h3>
+                  <p data-t="step3Body">
+                    Take any free juz, read it in the app and mark it as read. Everyone sees the
+                    khatm move forward.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <figure class="board">
+            <figcaption class="board-head">
+              <h3 data-t="boardTitle">The 30 juz</h3>
+              <span data-t="boardNote">Example of a group</span>
+            </figcaption>
+            <ul class="juz" id="juz" aria-hidden="true"></ul>
+            <ul class="legend">
+              <li><span class="swatch read"></span><span data-t="read">Read</span></li>
+              <li><span class="swatch mine"></span><span data-t="mine">Yours</span></li>
+              <li><span class="swatch"></span><span data-t="taken">Taken</span></li>
+              <li><span class="swatch free"></span><span data-t="free">Free</span></li>
+            </ul>
+          </figure>
+        </section>
+
+        <section class="trust" aria-labelledby="trust-title">
+          <h2 id="trust-title" data-t="trustTitle">Your group sees only what it needs</h2>
+          <ul class="trust-list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7" />
+              </svg>
+              <span data-t="trust1"
+                >Members see the group, who took which juz and the names they chose. Nothing
+                else.</span
+              >
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7" />
+              </svg>
+              <span data-t="trust2"
+                >No sign-up. You can use a nickname, and leave the group whenever you like.</span
+              >
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7" />
+              </svg>
+              <span>
+                <span data-t="trust3">No ads, and your data is never sold.</span>
+                <a data-page="privacy" href="../privacy/" data-t="trustLink"
+                  >Read the privacy policy</a
+                >
+              </span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="about" aria-labelledby="about-title">
+          <img src="icon.png" width="64" height="64" alt="" loading="lazy" />
+          <div>
+            <h2 id="about-title" data-t="aboutTitle">About Wird</h2>
+            <p data-t="aboutBody">
+              Your wird is the portion of Quran and dhikr you keep every day. The app brings it
+              together: the Quran, memorization and revision, prayer times, adhkar and Ramadan.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <a data-page="privacy" href="../privacy/" data-t="privacy">Privacy policy</a>
+        <a data-page="terms" href="../terms/" data-t="terms">Terms of service</a>
+        <a href="mailto:nacer.bey7@gmail.com" data-t="contact">Contact us</a>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var words = {
+          en: {
+            copied: 'Copied',
+            nothing:
+              'Nothing opened? Wird may not be installed on this device yet. Install it with the button above.',
+          },
+          fr: {
+            pageTitle: 'Rejoindre un khatm en groupe | Wird',
+            title: 'On vous invite à un khatm en groupe',
+            lead: 'Lisez tout le Coran ensemble. Chacun prend un ou plusieurs des 30 juz, et vous terminez le khatm en groupe.',
+            codeLabel: 'Le code de votre groupe',
+            copy: 'Copier',
+            copied: 'Copié',
+            noCode:
+              'Ce lien ne contient pas de code de groupe. Demandez à la personne qui vous invite de renvoyer l’invitation ou de vous donner le code.',
+            install: 'Installer depuis Google Play',
+            open: 'J’ai déjà Wird, ouvrir l’invitation',
+            nothing:
+              'Rien ne s’est ouvert ? Wird n’est peut-être pas encore installé sur cet appareil. Installez-le avec le bouton ci-dessus.',
+            note: 'Gratuit, pour téléphones et tablettes Android',
+            howTitle: 'Comment participer',
+            step1: 'Installez Wird',
+            step1Body:
+              'Utilisez le bouton de cette page. Wird ouvre ensuite votre invitation de lui-même, après une courte configuration.',
+            step2: 'Rejoignez le groupe',
+            step2Body:
+              'Si l’invitation ne s’ouvre pas, touchez Khatm en groupe sur l’accueil, puis Rejoindre avec un code.',
+            step3: 'Choisissez votre juz',
+            step3Body:
+              'Prenez un juz libre, lisez-le dans l’application et marquez-le comme lu. Tout le groupe voit le khatm avancer.',
+            boardTitle: 'Les 30 juz',
+            boardNote: 'Exemple de groupe',
+            read: 'Lu',
+            mine: 'À vous',
+            taken: 'Pris',
+            free: 'Libre',
+            trustTitle: 'Le groupe ne voit que le nécessaire',
+            trust1:
+              'Les membres voient le groupe, qui a pris quel juz et le nom choisi. Rien d’autre.',
+            trust2:
+              'Aucune inscription. Un surnom suffit, et vous pouvez quitter le groupe quand vous voulez.',
+            trust3: 'Pas de publicité, et vos données ne sont jamais vendues.',
+            trustLink: 'Lire la politique de confidentialité',
+            aboutTitle: 'À propos de Wird',
+            aboutBody:
+              'Votre wird est la part de Coran et de dhikr que vous gardez chaque jour. L’application la réunit : le Coran, la mémorisation et la révision, les heures de prière, les adhkar et le Ramadan.',
+            privacy: 'Confidentialité',
+            terms: 'Conditions d’utilisation',
+            contact: 'Nous contacter',
+          },
+          ar: {
+            pageTitle: 'انضم إلى ختمة جماعية | وِرد',
+            name: 'وِرد',
+            title: 'دُعيت إلى ختمة جماعية',
+            lead: 'اقرؤوا القرآن كاملًا معًا: يأخذ كل واحد جزءًا أو أكثر من الأجزاء الثلاثين، فتختمون جماعةً.',
+            codeLabel: 'رمز مجموعتك',
+            copy: 'نسخ',
+            copied: 'نُسخ',
+            noCode:
+              'لا يحتوي هذا الرابط على رمز المجموعة. اطلب ممّن دعاك أن يعيد إرسال الدعوة أو أن يعطيك الرمز.',
+            install: 'ثبّت التطبيق من Google Play',
+            open: 'لديّ تطبيق وِرد، افتح الدعوة',
+            nothing: 'لم يُفتح شيء؟ ربما لم يُثبَّت وِرد على هذا الجهاز بعد. ثبّته من الزر أعلاه.',
+            note: 'مجاني، لهواتف أندرويد وأجهزته اللوحية',
+            howTitle: 'كيف تنضم',
+            step1: 'ثبّت تطبيق وِرد',
+            step1Body: 'استعمل الزر في هذه الصفحة، وسيفتح التطبيق دعوتك وحده بعد إعداد قصير.',
+            step2: 'انضم إلى المجموعة',
+            step2Body: 'إن لم تُفتح الدعوة فاضغط «ختمة جماعية» في الصفحة الرئيسية، ثم «انضم برمز».',
+            step3: 'اختر جزءك',
+            step3Body:
+              'خذ أي جزء متاح، واقرأه في التطبيق، ثم علّمه مقروءًا، فيرى الجميع تقدّم الختمة.',
+            boardTitle: 'الأجزاء الثلاثون',
+            boardNote: 'مثال لمجموعة',
+            read: 'مقروء',
+            mine: 'لك',
+            taken: 'مأخوذ',
+            free: 'متاح',
+            trustTitle: 'لا ترى المجموعة إلا ما يلزم',
+            trust1: 'يرى الأعضاء المجموعة ومن أخذ كل جزء والاسم الذي اختاره، ولا شيء غير ذلك.',
+            trust2: 'بلا تسجيل. يكفي لقب أو كنية، ويمكنك مغادرة المجموعة متى شئت.',
+            trust3: 'بلا إعلانات، ولا تُباع بياناتك أبدًا.',
+            trustLink: 'اقرأ سياسة الخصوصية',
+            aboutTitle: 'عن تطبيق وِرد',
+            aboutBody:
+              'وِردك هو ما تحافظ عليه كل يوم من القرآن والذكر. يجمعه لك التطبيق في مكان واحد: القرآن، والحفظ والمراجعة، ومواقيت الصلاة، والأذكار، ورمضان.',
+            privacy: 'سياسة الخصوصية',
+            terms: 'شروط الاستخدام',
+            contact: 'تواصل معنا',
+          },
+        };
+        var root = document.documentElement;
+        var $ = function (id) {
+          return document.getElementById(id);
+        };
+        var all = function (selector) {
+          return Array.prototype.slice.call(document.querySelectorAll(selector));
+        };
+        // The page itself is written in English.
+        words.en.pageTitle = document.title;
+        all('[data-t]').forEach(function (node) {
+          words.en[node.dataset.t] = node.textContent.replace(/\s+/g, ' ').trim();
+        });
+
+        function show(language) {
+          var text = words[language];
+          root.lang = language;
+          root.dir = language === 'ar' ? 'rtl' : 'ltr';
+          document.title = text.pageTitle;
+          all('[data-t]').forEach(function (node) {
+            node.textContent = text[node.dataset.t] || words.en[node.dataset.t];
+          });
+          $('nothing').textContent = text.nothing;
+          all('[data-page]').forEach(function (link) {
+            link.href = '../' + link.dataset.page + '/' + (language === 'en' ? '' : language + '/');
+          });
+          all('[data-language]').forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.dataset.language === language));
+          });
+        }
+
+        // The reader's last choice here, or else the first of their browser's languages we have.
+        var saved = null;
+        try {
+          saved = localStorage.getItem('language');
+        } catch (e) {}
+        var wanted = [saved]
+          .concat(navigator.languages || [navigator.language])
+          .map(function (tag) {
+            return String(tag || '')
+              .slice(0, 2)
+              .toLowerCase();
+          })
+          .filter(function (tag) {
+            return Object.prototype.hasOwnProperty.call(words, tag);
+          });
+        show(wanted[0] || 'en');
+        all('[data-language]').forEach(function (button) {
+          button.addEventListener('click', function () {
+            show(button.dataset.language);
+            try {
+              localStorage.setItem('language', button.dataset.language);
+            } catch (e) {}
+          });
+        });
+
+        // The code comes from the link (?code=...): shown here and passed to the app.
+        var code = (new URLSearchParams(location.search).get('code') || '')
+          .replace(/[^A-Za-z0-9]/g, '')
+          .toUpperCase();
+        if (code) {
+          $('code').textContent = code;
+          $('with-code').hidden = false;
+          $('without-code').hidden = true;
+          $('open').href = 'hifzplanner://khatm/' + code;
+          // Google Play hands the code to the app after the install (src/khatm/InviteFromInstall.tsx).
+          all('[data-store]').forEach(function (link) {
+            link.href += '&referrer=' + encodeURIComponent('khatm=' + code);
+          });
+        }
+        if (!navigator.clipboard) $('copy').hidden = true;
+        $('copy').addEventListener('click', function () {
+          navigator.clipboard.writeText(code).then(
+            function () {
+              $('copy-label').textContent = words[root.lang].copied;
+              setTimeout(function () {
+                $('copy-label').textContent = words[root.lang].copy;
+              }, 2000);
+            },
+            function () {},
+          );
+        });
+
+        // Without the app, the browser does nothing at all: say why.
+        $('open').addEventListener('click', function () {
+          setTimeout(function () {
+            if (!document.hidden) $('nothing').hidden = false;
+          }, 1800);
+        });
+
+        // r: read, m: yours, t: taken, f: free
+        'rrrrtrrttrrtmmttrtftttfrtffrrr'.split('').forEach(function (state, index) {
+          var cell = document.createElement('li');
+          cell.textContent = index + 1;
+          cell.className = { r: 'read', m: 'mine', t: '', f: 'free' }[state];
+          $('juz').appendChild(cell);
+        });
+      })();
+    </script>
+  </body>
+</html>
