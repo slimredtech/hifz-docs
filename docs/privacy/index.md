@@ -8,7 +8,7 @@ lang: en
 
 **English** · [Français](fr/) · [العربية](ar/)
 
-_Last updated: 15 December 2026_
+_Last updated: 22 December 2026_
 
 Wird ("وِرد", formerly Hifz Planner, "the app") is a daily companion for Muslims: Quran
 memorization and revision, prayer times, adhkar, the mushaf, Ramadan, group khatm, and points
@@ -34,20 +34,20 @@ and crash reports (Firebase) help us improve the app; you can turn them off in S
 | Activity days                        | The days you used the app, the number of reviews, whether the day's plan was completed, and which parts of the app you used that day (hifz, Quran, prayer times, adhkar, Ramadan, group khatm), never what you read or prayed                 | Streak across phones; to measure, in aggregate, whether the app helps people keep going |
 | Display name (optional)              | A name you may choose for teachers, partners, group khatms and leaderboard circles (40 characters at most)                                                                                                                                    | Shown only to people you link with or share a group or circle with                      |
 | Teacher and partner links (optional) | Who you are linked with, invite codes, weekly assignments (pages and a note of up to 140 characters)                                                                                                                                          | Teacher mode and accountability partner                                                 |
-| Group khatm (optional)               | The groups you create or join (a group name of up to 40 characters, its code), and which juz you took and read                                                                                                                                | To read the Quran together                                                              |
+| Group khatm (optional)               | The groups you create or join (a group name of up to 40 characters, its code, the day it wants to finish by, its organiser), and which juz you took and read, and when                                                                        | To read the Quran together                                                              |
 | Points                               | For each day: how many times you did each kind of counted action (for example pages reviewed, adhkar sets finished, tasbih rounds), and a random ID for each of your phones so that two phones never count twice. Never what you read or said | To keep your points, level and badges on all your phones                                |
 | Leaderboards and circles (optional)  | Whether you share your points, the circles you create or join (a name of up to 40 characters and its code), and whether the weekly summary is on                                                                                              | To rank your week among people you chose                                                |
 | Notification token (optional)        | If you are in a group khatm or share your points, and allow notifications: this phone's Firebase notification token, the app's language and the phone's difference from UTC (for example +1 hour), never its location                         | Group khatm news, and the weekly summary on Saturday morning at your local time         |
 
 **Stays on your phone only:** the city or coordinates you choose for prayer times and reminders,
 your language, theme and display options, your adhkar counts, the scores of your last 20 tajweed
-checks (what was read and the remarks per rule, never audio), your Ramadan khatm, fasting log and Ramadan reminders, backup files you export, and your scheduled
+checks (what was read and the remarks per rule, never audio), the page you reached in a group's juz and its reminder, the group invitation the app was installed from (read once from Google Play), your Ramadan khatm, fasting log and Ramadan reminders, backup files you export, and your scheduled
 notifications. Prayer times are calculated on the phone.
 
 **Your location (optional):** if you tap "Use my location", the app asks Android for your
-approximate location once, on the phone, to find the nearest city. Only that city (or, far from
-any listed city, coordinates rounded to about a kilometre) is kept, on the phone; your location is
-never sent to us or to anyone else. The app cannot read your precise location or your location in
+approximate location once, on the phone, so that prayer times are computed for where you are.
+Only coordinates rounded to about a kilometre, and the name of the nearest listed city, are kept,
+on the phone; your location is never sent to us or to anyone else. The app cannot read your precise location or your location in
 the background.
 
 **Technical data:** like any online service, our hosting provider processes your IP address and
@@ -135,7 +135,7 @@ time in Settings > "Share anonymous usage and crash reports"; nothing more is se
 - **Usage statistics:** the screens opened (by name, such as "reader" or "adhkar", never a page,
   group or code), and actions such as finishing onboarding, a page read or memorized, a review
   rating, how long the app takes to open, a recitation played or checked, an ayah or dhikr shared, a set of adhkar or a tasbih
-  round finished, a group khatm created or joined, a level reached or a badge earned,
+  round finished, a group khatm created, joined or started again, an invitation shared, a juz taken or read, a level reached or a badge earned,
   points sharing turned on or off, a circle created or joined, a download started, the support screen viewed
   or a purchase. Each comes with short labels only (riwaya, reciter, colour, number of ayahs), and
   with your setup (language, riwaya, theme, text size, app colour, whether tajweed or
